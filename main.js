@@ -9,7 +9,7 @@
 (function () {
   'use strict';
 
-  const WASM_URL = 'public/ikemen.wasm';
+  const WASM_URL = 'ikemen.wasm';
 
   const loader = document.getElementById('loader');
   const bar = document.getElementById('bar');
