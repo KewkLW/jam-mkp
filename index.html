@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Ikemen GO — Web</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="640" height="480" tabindex="0"></canvas>
+
+  <div id="loader" class="overlay">
+    <div class="panel">
+      <h1>IKEMEN <span class="accent">GO</span></h1>
+      <div class="subtitle">WebAssembly build</div>
+      <div class="progress">
+        <div id="bar" class="bar"></div>
+      </div>
+      <div id="status" class="status">Fetching runtime…</div>
+    </div>
+  </div>
+
+  <div id="net" class="panel net hidden">
+    <div class="row">
+      <button id="hostBtn">Host</button>
+      <button id="joinBtn">Join</button>
+      <button id="closeNet" class="ghost" aria-label="Close">×</button>
+    </div>
+    <div class="row">
+      <textarea id="netCode" rows="4" spellcheck="false" placeholder="Share the link your peer pasted here, or paste their reply."></textarea>
+    </div>
+    <div class="row">
+      <button id="copyLinkBtn" disabled>Copy invite link</button>
+      <button id="applyReplyBtn" disabled>Apply peer reply</button>
+    </div>
+    <div id="netStatus" class="status">Idle.</div>
+  </div>
+
+  <button id="openNet" class="corner top-right" title="Netplay">NET</button>
+</main>
+
+<a id="vibejam" href="https://jam.pieter.com/2026/" target="_blank" rel="noopener"
+   title="Vibe Coding Game Jam 2026">
+  🕹️ Vibe Jam 2026
+</a>
+
+<script src="manifest.js"></script>
+<script src="fs_shim.js"></script>
+<script src="wasm_exec.js"></script>
+<script src="signaling.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+:root {
+  --bg: #0b0d10;
+  --bg-alt: #12161b;
+  --fg: #e6e8eb;
+  --muted: #8a93a0;
+  --accent: #ff4b5c;
+  --accent-2: #4fd0ff;
+  --border: #232933;
+  --ok: #4ade80;
+  --warn: #fbbf24;
+  --err: #f87171;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow: hidden;
+  user-select: none;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+#game {
+  width: min(100vw, calc(100vh * 4 / 3));
+  height: min(100vh, calc(100vw * 3 / 4));
+  max-width: 100vw;
+  max-height: 100vh;
+  background: #000;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  outline: none;
+}
+
+#game:focus { box-shadow: 0 0 0 2px var(--accent-2) inset; }
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 50% 40%, rgba(255,75,92,0.08), rgba(0,0,0,0.85) 60%);
+  backdrop-filter: blur(6px);
+  z-index: 20;
+  transition: opacity 300ms ease;
+}
+
+.overlay.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.panel {
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px 28px;
+  min-width: 320px;
+  max-width: 520px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+}
+
+.panel h1 {
+  margin: 0 0 4px;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  font-weight: 800;
+}
+
+.accent { color: var(--accent); }
+
+.subtitle {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 18px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.progress {
+  height: 8px;
+  background: #0a0c10;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  transition: width 120ms ease-out;
+}
+
+.status {
+  color: var(--muted);
+  font-size: 12px;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.status.ok  { color: var(--ok); }
+.status.err { color: var(--err); }
+.status.warn{ color: var(--warn); }
+
+.net {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 15;
+  min-width: 360px;
+  max-width: 420px;
+}
+
+.net .row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+  align-items: stretch;
+}
+
+.net textarea {
+  flex: 1;
+  background: #0a0c10;
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 11px;
+  resize: vertical;
+  min-height: 72px;
+}
+
+.net textarea:focus {
+  outline: none;
+  border-color: var(--accent-2);
+}
+
+button {
+  background: var(--border);
+  color: var(--fg);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 120ms, border-color 120ms, transform 60ms;
+}
+
+button:hover:not(:disabled) { background: #2b323d; border-color: var(--accent-2); }
+button:active:not(:disabled) { transform: translateY(1px); }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+button.ghost {
+  background: transparent;
+  color: var(--muted);
+  padding: 4px 10px;
+}
+
+.corner {
+  position: fixed;
+  z-index: 10;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  padding: 6px 10px;
+}
+
+.top-right { top: 16px; right: 16px; }
+
+.hidden { display: none !important; }
+
+#vibejam {
+  position: fixed;
+  bottom: -1px;
+  right: -1px;
+  padding: 8px 14px 8px 16px;
+  background: #fff;
+  color: #111;
+  text-decoration: none;
+  font-family: 'system-ui', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  border-top-left-radius: 12px;
+  z-index: 50;
+  border: 1px solid #ccc;
+  box-shadow: -2px -2px 10px rgba(0,0,0,0.3);
+  transition: transform 120ms ease;
+}
+
+#vibejam:hover {
+  transform: translate(-2px, -2px);
+}
+
+@media (max-width: 600px) {
+  .net { left: 8px; right: 8px; min-width: 0; max-width: none; }
+  #vibejam { font-size: 11px; padding: 6px 10px; }
+}
