@@ -1,0 +1,86 @@
+; ermaccer mugenhook - animated portraits
+; format:
+; operation mode 0 :
+; a - Row
+; b - Column
+; c - Animation
+; d - Alternate Animation for P2
+; e - Select Animation
+; f - Alternate Select Animation for P2
+; g - File name (512 max, no spaces)
+; ---- These settings require ini bEnableAnimationScale set to true!
+; h - Scale X
+; i - Scale Y
+; ---------------------
+; operation mode 1 :
+; a - Character ID
+; b - Animation
+; c - Alternate Animation for P2
+; d - Select Animation
+; e - Alternate Select Animation for P2
+; f - File name (512 max, no spaces)
+; ---- These settings require ini bEnableAnimationScale set to true!
+; g - Scale X
+; h - Scale Y
+;
+;
+0 0 0 180 180  chars/Cage/Cage.air
+1 0 0 180 180  chars/Nightwolf/Nightwolf.air
+2 0 0 180 180  chars/Sindel/Sindel.air
+3 0 0 180 180  chars/Cyrax/1.air
+4 0 0 180 180  chars/Stryker/Stryker.air
+5 0 0 180 180  chars/sheeva/sheeva.air
+6 0 0 180 180  chars/ermac/1.air
+7 0 0 180 180  chars/rain/1.air
+8 0 0 180 180  chars/Kano/Kano.air
+9 0 0 180 180  chars/jade/1.air
+10 0 0 180 180  chars/Baraka/Baraka.air
+11 0 0 180 180  chars/sektor/1.air
+12 0 0 180 180  chars/Kabal/Kabal.air
+13 0 0 180 180  chars/Sonya/Sonya.air
+14 0 0 180 180  chars/Liu_Kang/Liu_Kang.air
+15 0 0 180 180  chars/Subzero/Subzero.air
+16 0 0 180 180  chars/kung_lao/kung_lao.air
+17 0 0 180 180  chars/Kitana/1.air
+18 0 0 180 180  chars/noob_saibot/1.air
+19 0 0 180 180  chars/smoke/1.air
+20 0 0 180 180  chars/drahmin/drahmin.air
+21 0 0 180 180  chars/Raiden/Raiden.air
+22 0 0 180 180  chars/human_smoke/1.air
+23 0 0 180 180  chars/subzero1st/1.air
+24 0 0 180 180  chars/Jax/Jax.air
+25 0 0 180 180  chars/Reptile\1.air
+26 0 0 180 180  chars/Mileena/1.air
+27 0 0 180 180  chars/Scorpion/1.air
+28 0 0 180 180  chars/kai/kai.air
+29 0 0 180 180  chars/lk520/1.air
+30 0 0 180 180  chars/sareena/sareena.air
+31 0 0 180 180  chars/tremor/1.air
+32 0 0 180 180  chars/reiko/1.air
+33 0 0 180 180  chars/chameleon/1.air
+34 0 0 180 180  chars/chameleon3/1.air
+35 0 0 180 180  chars/khameleon/1.air
+36 0 0 180 180  chars/hydroproject/1.air
+37 0 0 180 180  chars/jarek/jarek.air
+38 0 0 180 180  chars/hsu_hao/hsu_hao.air
+39 0 0 180 180  chars/fujin/fujin.air
+40 0 0 180 180  chars/tanya/1.air
+41 0 0 180 180  chars/BoRaiCho/BoRaiCho.air
+42 0 0 180 180  chars/kenshi/1.air
+43 0 0 180 180  chars/nitara/1.air
+44 0 0 180 180  chars/frost/1.air
+45 0 0 180 180  chars/skarlet/1.air
+46 0 0 180 180  chars/shinnok/shinnok.air
+47 0 0 180 180  chars/quan_chi/1.air
+48 0 0 180 180  chars/Meat/1.air
+49 0 0 180 180  chars/shang_tsung/shang_tsung.air
+50 0 0 180 180  chars/hotaru/1.air
+51 189 189 180 180  chars/motaro/1.air
+52 0 0 180 180  chars/kintaro/kintaro.air
+53 0 0 180 180  chars/shao_kahn/1.air
+54 0 0 180 180  chars/goro/1.air
+55 0 0 180 180  chars/blaze/1.air	
+56 0 0 180 180  chars/inferno_scorpion/1.air 
+58 0 0 180 180  chars/endurance/1.air
+57 0 0 180 180  chars/endurance1/1.air
+59 0 0 180 180  chars/endurance2/1.air

@@ -1,0 +1,70 @@
+; original Liu Kang by MKP Team
+; MK3 arcade sprites ripped by fly
+; new edits by 9fallen a.k.a. fallingstars
+; MK2-MK3 sound rips by Le@N
+; MK4 sound rips by ThaRealest
+; fire & smoke effects by PhoboSS
+; compiled & updated by borg117
+
+;-------------------------------------------
+[Info]
+;-------------------------------------------
+
+name         = "Liu_Kang"
+displayname  = "Liu Kang"
+versiondate  = 03,04,2015
+mugenversion = 1.0
+pal.defaults = 1,2
+localcoord = 400,254
+;-------------------------------------------
+
+[Files]
+cmd      = 1.cmd
+cns      = 1.cns
+st       = 1.cns
+st2      = sp.st
+st3      = ../../data/MKP/bmoves.st
+st4      = ../../data/MKP/Pit.st
+st5      = ../../data/MKP/Fatality.st
+st6      = finishers.st
+st7      = kombos.st
+st8      = brutality.st
+stcommon = common1.cns
+sprite   = 1.sff
+anim     = liu_kang.air
+sound    = mk3.snd; mk2, mk3, mk4, mkd
+pal1     = liukang_default.act
+pal2     = liukang_yellow.act
+pal3     = liukang_white.act
+pal4     = liukang_green.act
+pal5     = liukang_bleu.act
+pal6     = liukang_black.act
+pal7     = liukang_fire.act
+pal8     = liukang_brown.act
+pal9     = liukang_zombie.act
+pal10    = liukang_purple.act
+pal11    = liukang_wave.act
+pal12    = liukang_zombie_B.act
+
+[Palette Keymap]
+a = 1
+b = 6
+c = 2
+x = 4
+y = 3
+z = 5
+a2 = 7
+b2 = 12
+c2 = 8
+x2 = 10
+y2 = 9
+z2 = 11
+
+;-------------------------------------------
+[Arcade]
+;-------------------------------------------
+
+intro.storyboard  = intro.def
+ending.storyboard = ../../data/ending/liukang_end.def
+
+;-------------------------------------------

@@ -1,0 +1,175 @@
+{
+  "source": "stages/MK6/The_Pit_MKD.sff",
+  "version": "v2",
+  "atlases": [
+    {
+      "path": "stages/MK6/The_Pit_MKD.00.webp",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "path": "stages/MK6/The_Pit_MKD.01.webp",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "frames": [
+    {
+      "group": 0,
+      "number": 0,
+      "atlas": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1000,
+      "height": 999,
+      "offsetX": 500,
+      "offsetY": 999,
+      "palette": 0,
+      "colorDepth": 8
+    },
+    {
+      "group": 0,
+      "number": 1,
+      "atlas": 0,
+      "x": 1000,
+      "y": 0,
+      "width": 128,
+      "height": 40,
+      "offsetX": 64,
+      "offsetY": 40,
+      "palette": 12,
+      "colorDepth": 8
+    },
+    {
+      "group": 0,
+      "number": 2,
+      "atlas": 0,
+      "x": 1128,
+      "y": 0,
+      "width": 259,
+      "height": 969,
+      "offsetX": 129,
+      "offsetY": 0,
+      "palette": 14,
+      "colorDepth": 8
+    },
+    {
+      "group": 1,
+      "number": 0,
+      "atlas": 0,
+      "x": 0,
+      "y": 999,
+      "width": 1024,
+      "height": 256,
+      "offsetX": 512,
+      "offsetY": 256,
+      "palette": 1,
+      "colorDepth": 8
+    },
+    {
+      "group": 2,
+      "number": 0,
+      "atlas": 0,
+      "x": 0,
+      "y": 1255,
+      "width": 1253,
+      "height": 764,
+      "offsetX": 626,
+      "offsetY": 18,
+      "palette": 7,
+      "colorDepth": 8
+    },
+    {
+      "group": 3,
+      "number": 0,
+      "atlas": 0,
+      "x": 1253,
+      "y": 1255,
+      "width": 128,
+      "height": 32,
+      "offsetX": 64,
+      "offsetY": 32,
+      "palette": 3,
+      "colorDepth": 8
+    },
+    {
+      "group": 3,
+      "number": 1,
+      "atlas": 0,
+      "x": 1381,
+      "y": 1255,
+      "width": 57,
+      "height": 57,
+      "offsetX": 28,
+      "offsetY": 28,
+      "palette": 5,
+      "colorDepth": 8
+    },
+    {
+      "group": 3,
+      "number": 2,
+      "atlas": 0,
+      "x": 1438,
+      "y": 1255,
+      "width": 64,
+      "height": 64,
+      "offsetX": 31,
+      "offsetY": 32,
+      "palette": 6,
+      "colorDepth": 8
+    },
+    {
+      "group": 4,
+      "number": 0,
+      "atlas": 0,
+      "x": 1502,
+      "y": 1255,
+      "width": 384,
+      "height": 96,
+      "offsetX": 192,
+      "offsetY": 96,
+      "palette": 9,
+      "colorDepth": 8
+    },
+    {
+      "group": 4,
+      "number": 1,
+      "atlas": 1,
+      "x": 0,
+      "y": 0,
+      "width": 400,
+      "height": 101,
+      "offsetX": 200,
+      "offsetY": 101,
+      "palette": 10,
+      "colorDepth": 8
+    },
+    {
+      "group": 4,
+      "number": 2,
+      "atlas": 1,
+      "x": 400,
+      "y": 0,
+      "width": 398,
+      "height": 99,
+      "offsetX": 199,
+      "offsetY": 99,
+      "palette": 11,
+      "colorDepth": 8
+    },
+    {
+      "group": 99,
+      "number": 0,
+      "atlas": 1,
+      "x": 798,
+      "y": 0,
+      "width": 452,
+      "height": 254,
+      "offsetX": 226,
+      "offsetY": 127,
+      "palette": 8,
+      "colorDepth": 8
+    }
+  ],
+  "frameCount": 12
+}

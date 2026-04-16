@@ -1,0 +1,316 @@
+[Info]
+localcoord = 400,254
+
+[SceneDef]
+spr = ../../stages/MK2/The_Tower.sff
+
+font1 = ../../font/MK3small.def
+font2 = ../../font/UMK3.def
+
+[Scene 0]
+fadein.time = 60
+fadeout.time = 120
+bg.name = Scene0bg
+clearcolor = 57,74,99
+layerall.pos = 200,0
+
+layer0.font = 2,0,0
+layer0.text = "GAME OVER"
+layer0.offset = 0,134
+
+bgm = gameover.ogg
+bgm.loop = 1
+
+end.time = 4132
+
+;------------------------------------
+
+[scene0bgdef]
+
+[scene0BG ќблака/ƒальний слой]
+type = normal
+spriteno = 0,5
+velocity = 0.5,0
+delta = .875,0;1
+start = -94,13
+tile = 1,0
+mask = 1
+
+[scene0BG ќблака/Ѕлижний слой]
+type = normal
+spriteno = 0,5
+velocity = 1,0
+delta = .875,0;1
+start = -133,55
+tile = 1,0
+mask = 1
+
+[scene0BG ќблака/оч Ѕлижний слой]
+type = normal
+spriteno = 0,5
+velocity = 1.5,0
+delta = .875,0;1
+start = -233,145
+tile = 1,0
+mask = 1
+
+[scene0BG ѕереход между этажами/¬низу экрана]
+type = normal
+spriteno = 0,1
+ID = 1
+delta = 1,1
+start = 0,247
+tile = 1,0
+
+[scene0BG ѕол]
+type = parallax
+spriteno = 0,0
+ID = 1
+delta = .875,1
+start = 0,245
+width = 1200,1380
+
+[scene0BG ѕлинтус]
+type = normal
+spriteno = 0,2
+ID = 1
+delta = .875,1
+start = -50,174
+tile = 1,0
+
+[scene0BG —тена]
+type = normal
+spriteno = 0,4
+ID = 1
+delta = .875,1
+start = 8,-67
+mask = 1
+
+[scene0BG  олонны]
+type = normal
+spriteno = 0,3
+ID = 1
+delta = .9,1
+start = 0,-17
+mask = 1
+
+[scene0BG ƒальн€€ стату€ 1]
+type = normal
+spriteno = 0,13
+ID = 1
+delta = .9,1
+start = 385,41
+mask = 1
+
+[scene0BG ƒальн€€ стату€ 2]
+type = normal
+spriteno = 0,13
+ID = 1
+delta = .9,1
+start = 331,41
+mask = 1
+
+[scene0BG ƒальн€€ стату€ 3]
+type = normal
+spriteno = 0,13
+ID = 1
+delta = .9,1
+start = 277,41
+mask = 1
+
+[scene0BG ƒальн€€ стату€ 4]
+type = normal
+spriteno = 0,13
+ID = 1
+delta = .9,1
+start = 223,41
+mask = 1
+
+[scene0BG Ѕлижн€€ стату€ 1]
+type = normal
+spriteno = 0,14
+ID = 1
+delta = 0.94,1
+start = 376,25
+mask = 1
+
+[scene0BG Ѕлижн€€ стату€ 2]
+type = normal
+spriteno = 0,14
+ID = 1
+delta = 0.94,1
+start = 315,25
+mask = 1
+
+[scene0BG Ѕлижн€€ стату€ 3]
+type = normal
+spriteno = 0,14
+ID = 1
+delta = 0.94,1
+start = 254,25
+mask = 1
+
+[scene0BG ѕереход между этажами]
+type = normal
+spriteno = 0,1
+ID = 1
+delta = 1,1
+start = 0,-130
+tile = 1,0
+mask = 1
+
+;====================
+; Ѕашн€/¬торой этаж
+;====================
+
+[scene0BG ¬торой этаж]
+type = normal
+spriteno = 1,0
+ID = 1
+delta = 1,1
+start = 10,-493
+mask = 1
+
+[scene0BG ѕереход между этажами]
+type = normal
+spriteno = 0,1
+ID = 1
+delta = 1,1
+start = 0,-556
+tile = 1,0
+mask = 1
+
+;====================
+; Ѕашн€/“ретий этаж
+;====================
+
+[scene0BG “ретий этаж]
+type = normal
+spriteno = 2,0
+ID = 1
+delta = 1,1
+start = 10,-919
+mask = 1
+
+[scene0BG —тена с символом ћ ]
+type = normal
+spriteno = 2,9
+ID = 1
+delta = 1,1
+start = 1,-772
+mask = 1
+
+[scene0BG ѕлам€ свечи]
+type = anim
+actionno = 2
+ID = 1
+delta = 1,1
+start = -3,-695
+
+[Begin action 2]
+2,1, 0,0, 5
+2,2, 0,0, 4
+2,3, 0,0, 4
+2,4, 0,0, 4
+2,5, 0,0, 5
+2,6, 0,0, 5
+2,7, 0,0, 5
+2,8, 0,0, 4
+
+[scene0BG ѕереход между этажами]
+type = normal
+spriteno = 0,1
+ID = 1
+delta = 1,1
+start = 0,-982
+tile = 1,0
+mask = 1
+
+;=======================
+; Ѕашн€/„етвЄртый этаж
+;=======================
+
+[scene0BG „етвЄртый этаж]
+type = normal
+ID = 1
+spriteno = 3,0
+delta = 1,1
+start = 12,-1285
+mask = 1
+
+[scene0BG ƒальн€€ стату€ слева]
+type = normal
+ID = 1
+spriteno = 3,1
+delta = 1,1
+start = -420,-1170
+mask = 1
+
+[scene0BG ƒальн€€ стату€ справа]
+type = anim
+ID = 1
+actionno = 3
+delta = 1,1
+
+[Begin Action 3]
+3,1, 435,-1170,-1,H
+
+[scene0BG Ѕлижн€€ стату€ слева]
+type = normal
+ID = 1
+spriteno = 3,2
+delta = 1,1
+start = -169,-1182
+mask = 1
+
+[scene0BG Ѕлижн€€ стату€ справа]
+type = anim
+ID = 1
+actionno = 4
+delta = 1,1
+
+[Begin Action 4]
+3,2, 184,-1182,-1,H
+
+[scene0BG ѕереход между этажами]
+type = normal
+ID = 1
+spriteno = 0,1
+delta = 1,1
+start = 0,-1348
+tile = 1,0
+mask = 1
+
+;===================
+; Ѕашн€/ѕ€тый этаж
+;===================
+
+[scene0BG ѕ€тый этаж]
+type = normal
+ID = 1
+spriteno = 4,0
+delta = 1,1
+start = 0,-1723
+mask = 1
+
+[scene0BGCtrlDef camera]
+looptime = -1
+ctrlID = 1
+
+[scene0BGCtrl camera set]
+type = posadd
+time = 0
+ctrlID = 1
+y = 1650
+
+[scene0BGCtrl camera pan]
+type = velset
+time = 300
+ctrlID = 1
+y = -0.5
+
+[scene0BGCtrl camera pan]
+type = velset
+time = 3600
+ctrlID = 1
+y = 0

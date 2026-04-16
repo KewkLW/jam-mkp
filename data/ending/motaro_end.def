@@ -1,0 +1,169 @@
+; main border texture by Le@N
+; extra border texture by Izayoi Emi
+; extra frame by Izayoi Emi
+; sample code by Emsi-D
+; text, more frames, scene coding by borg117
+
+[Info]
+localcoord = 400,254
+
+[SceneDef]
+spr = ../../data/ending/MKT_Ending.sff
+
+font1 = ../../font/MK3small.def
+
+startscene = 0
+
+[Scene 0]
+
+fadein.time = 60
+fadeout.time = 0
+
+bgm = ../../sound/Ending1.ogg
+bgm.loop = 1
+
+bg.name = Scene0bg
+
+end.time = 1140
+
+layerall.pos = 170,20
+
+layer2.font = 1,0,1
+layer2.text = "   When the last bid \n  of Earth's defense \n  vanishes, Motaro's \n  allegiance to Shao \nKahn serves its last \n          purpose."
+layer2.textdelay = 2
+layer2.offset = 25,65
+layer2.starttime = 60
+
+[Scene0bgDef]
+
+[Scene0bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene0bg Картинка]
+type = n
+spriteno = 2,29
+scalestart = 1,1
+start = 10,0
+
+[Scene0bg рамка0]
+type = n
+spriteno = 0,3
+scalestart = 1,1
+positionlink = 1
+mask = 1
+
+[Scene 1]
+
+bgm = ../../sound/Ending2.ogg
+bgm.loop = 1
+
+bg.name = Scene1bg
+
+end.time = 1080
+
+layerall.pos = 60,180
+
+layer2.font = 1,0,1
+layer2.text = " The amount of human souls stolen during the \nOutworld invasion is just enough for Motaro's \n   shamen - the same shamen responsible for \n    making him invincible to magic - to enact \n               their race's secret scheme."
+layer2.textdelay = 2
+layer2.offset = -50,0
+layer2.starttime = 12
+
+[Scene1bgDef]
+
+[Scene1bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene1bg Картинка]
+type = n
+spriteno = 1,29
+scalestart = 1,1
+start = 0,0
+
+[Scene1bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+mask = 1
+
+[Scene1bg рамка2]
+type = n
+spriteno = 0,2
+scalestart = 1,1
+mask = 1
+
+[Scene 2]
+
+fadein.time = 0
+fadeout.time = 120
+
+bg.name = Scene2bg
+
+end.time = 1080
+
+layerall.pos = 60,175
+
+layer2.font = 1,0,1
+layer2.text = "   Their plan is to transform all humans of \nformer Earth realm into centaurs. Soon, all \ninhabitants of the newly merged world will \n  know the feeling of walking on four legs. \nSeverely outnumbered, the shokan race will \n      pay dearly for their past treachery."
+layer2.textdelay = 2
+layer2.offset = -44,0
+layer2.starttime = 12
+
+[Scene2bgDef]
+
+[Scene2bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene2bg Картинка]
+type = n
+spriteno = 3,29
+scalestart = 1,1
+start = 0,0
+
+[Scene2bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+start = 0,0
+mask = 1
+
+[Scene2bg рамка2]
+type = n
+spriteno = 0,2
+scalestart = 1,1
+mask = 1
+
+[Scene 3]
+
+bgm = ../../sound/Ending3.ogg
+bgm.loop = 0
+
+fadein.time = 0
+fadeout.time = 30
+
+;bg.name = Scene3bg
+
+end.time = 300
+
+layerall.pos = 200,120
+
+layer1.font = 1,0,0;,255,0,0
+layer1.text = " Motaro will return \n for a new \nMortal Kombat!"

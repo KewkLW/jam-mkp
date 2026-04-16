@@ -1,0 +1,188 @@
+; main border texture by Le@N
+; extra border texture by Izayoi Emi
+; extra frames by Izayoi Emi, Max Arturo
+; sample code by Emsi-D
+; be edits, scene coding by borg117
+
+[Info]
+localcoord = 400,254
+
+[SceneDef]
+spr = ../../data/ending/MKT_Ending.sff
+
+font1 = ../../font/MK3small.def
+
+startscene = 0
+
+[Scene 0]
+
+fadein.time = 60
+fadeout.time = 0
+
+bgm = ../../sound/Ending1.ogg
+bgm.loop = 1
+
+bg.name = Scene0bg
+
+end.time = 1140
+
+layerall.pos = 170,20
+
+layer2.font = 1,0,1
+layer2.text = "When Outworld and Earth \n     merge, Raiden finds \n   himself battling Shao \n      Kahn without the \n      assistance of the \n           Elder Gods."
+layer2.textdelay = 2
+layer2.offset = 4,67
+layer2.starttime = 60
+
+[Scene0bgDef]
+
+[Scene0bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene0bg Картинка]
+type = n
+spriteno = 2,26
+scalestart = 1,1
+start = 10,0
+
+[Scene0bg рамка0]
+type = n
+spriteno = 0,3
+scalestart = 1,1
+positionlink = 1
+mask = 1
+
+[Scene 1]
+
+bgm = ../../sound/Ending2.ogg
+bgm.loop = 1
+
+bg.name = Scene1bg
+
+end.time = 1080
+
+layerall.pos = 60,180
+
+layer2.font = 1,0,1
+layer2.text = "The Thunder God must transform into a mortal \n in order to exist in the merged realms. When \n    he does this, he puts his own immortality \n  at risk. But Raiden has always found ways \n                  of fouling Kahn's plots."
+layer2.textdelay = 2
+layer2.offset = -54,0
+layer2.starttime = 12
+
+[Scene1bgDef]
+
+[Scene1bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene1bg Картинка]
+type = n
+spriteno = 1,26
+scalestart = 1,1
+start = 0,0
+
+[Scene1bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+start = -3,0
+mask = 1
+maskwindow = 0,0,400,254
+
+[Scene1bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+start = 3,0
+mask = 1
+maskwindow = -400,0,0,254
+
+[Scene1bg рамка2]
+type = n
+spriteno = 0,2
+scalestart = 1,1
+mask = 1
+
+[Scene 2]
+
+fadein.time = 0
+fadeout.time = 120
+
+bg.name = Scene2bg
+
+end.time = 1080
+
+layerall.pos = 60,175
+
+layer2.font = 1,0,1
+layer2.text = "He guides the chosen Earth warriors into \n  battle against the Outworld emperor's \n armies, then finally faces Kahn himself. \n The powerful beings fight until the very \n       core of the Earth is shaken, and \n            Raiden emerges victorious."
+layer2.textdelay = 2
+layer2.offset = -35,0
+layer2.starttime = 12
+
+[Scene2bgDef]
+
+[Scene2bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene2bg Картинка]
+type = n
+spriteno = 3,26
+scalestart = 1,1
+start = 0,0
+
+[Scene2bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+start = -3,0
+mask = 1
+maskwindow = 0,0,400,254
+
+[Scene2bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+start = 3,0
+mask = 1
+maskwindow = -400,0,0,254
+
+[Scene2bg рамка2]
+type = n
+spriteno = 0,2
+scalestart = 1,1
+mask = 1
+
+[Scene 3]
+
+bgm = ../../sound/Ending3.ogg
+bgm.loop = 0
+
+fadein.time = 0
+fadeout.time = 30
+
+;bg.name = Scene3bg
+
+end.time = 420
+
+layerall.pos = 200,120
+
+layer1.font = 1,0,0;,255,0,0
+layer1.text = " Raiden will return, \n if there's a new \nMortal Kombat!"

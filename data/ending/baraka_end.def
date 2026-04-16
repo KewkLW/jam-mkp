@@ -1,0 +1,186 @@
+; main border texture by Le@N
+; extra border texture by Izayoi Emi
+; extra frames by Izayoi Emi
+; sample code by Emsi-D
+; scene coding by borg117
+
+[Info]
+localcoord = 400,254
+
+[SceneDef]
+spr = ../../data/ending/MKT_Ending.sff
+
+font1 = ../../font/MK3small.def
+
+[Scene 0]
+
+fadein.time = 60
+fadeout.time = 0
+
+bgm = ../../sound/Ending1.ogg
+bgm.loop = 1
+
+bg.name = Scene2bg
+
+end.time = 1140
+
+layerall.pos = 60,180
+
+layer2.font = 1,0,1
+layer2.text = "   When Baraka's failure to apprehend \nseveral Earth warriors nearly results \n in Shao Kahn's demise, the nomad finds \n      himself fearing for his own life."
+layer2.textdelay = 2
+layer2.offset = -30,0
+layer2.starttime = 60
+
+[Scene0bgDef]
+
+[Scene0bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene0bg Картинка]
+type = n
+spriteno = 2,24
+scalestart = 1,1
+start = 10,0
+
+[Scene0bg рамка0]
+type = n
+spriteno = 0,3
+scalestart = 1,1
+positionlink = 1
+mask = 1
+
+[Scene 1]
+
+bgm = ../../sound/Ending2.ogg
+bgm.loop = 1
+
+bg.name = Scene1bg
+
+end.time = 1080
+
+layerall.pos = 60,180
+
+layer2.font = 1,0,1
+layer2.text = " He falls out of favor with his emperor, \n  and realizes it's only a matter of time \n   before Kahn enacts revenge. Baraka \nremains loyal until the opposition from \n   the Earth realm has been defeated."
+layer2.textdelay = 2
+layer2.offset = -27,0
+layer2.starttime = 12
+
+[Scene1bgDef]
+
+[Scene1bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene1bg Картинка]
+type = n
+spriteno = 3,24
+scalestart = 1,1
+start = 0,0
+
+[Scene1bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+start = -3,0
+mask = 1
+maskwindow = 0,0,400,254
+
+[Scene1bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+start = 3,0
+mask = 1
+maskwindow = -400,0,0,254
+
+[Scene1bg рамка2]
+type = n
+spriteno = 0,2
+scalestart = 1,1
+mask = 1
+
+[Scene 2]
+
+fadein.time = 0
+fadeout.time = 120
+
+bg.name = Scene0bg
+
+end.time = 1080
+
+layerall.pos = 170,20
+
+layer2.font = 1,0,1
+layer2.text = "With Kahn in a weakened \n   state from his battle \n    with Raiden, Baraka \n strikes. The despondent \nemperor is no match for \n  Baraka's attack. Then, \n fearing reprisal from \n    those loyal to Kahn, \n   Baraka escapes back \n    into nomadic ruins \n   from which he came."
+layer2.textdelay = 2
+layer2.offset = 5,37
+layer2.starttime = 12
+
+[Scene2bgDef]
+
+[Scene2bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene2bg Картинка]
+type = n
+spriteno = 1,24
+scalestart = 1,1
+start = 0,0
+
+[Scene2bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+start = -3,0
+mask = 1
+maskwindow = 0,0,400,254
+
+[Scene2bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+start = 3,0
+mask = 1
+maskwindow = -400,0,0,254
+
+[Scene2bg рамка2]
+type = n
+spriteno = 0,2
+scalestart = 1,1
+mask = 1
+
+[Scene 3]
+
+bgm = ../../sound/Ending3.ogg
+bgm.loop = 0
+
+fadein.time = 0
+fadeout.time = 30
+
+;bg.name = Scene3bg
+
+end.time = 300
+
+layerall.pos = 200,120
+
+layer1.font = 1,0,0;,255,0,0
+layer1.text = " Baraka will return \n for a new \nMortal Kombat!"

@@ -1,0 +1,12 @@
+; ermaccer mugenhook - animated icons
+; Format:
+; a - Char ID
+; b - Animation
+; c - File
+; d - Flags:
+;  0 - acts like 2 
+;  2 - Plays animation once and stops 
+;  4 - Plays animation constantly
+;  16 - Variation flag, use this for variation chars
+
+27 9901 data/MKP/system.def 16

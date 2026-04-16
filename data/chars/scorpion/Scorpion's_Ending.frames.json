@@ -1,0 +1,53 @@
+{
+  "source": "chars/scorpion/Scorpion's_Ending.sff",
+  "version": "v2",
+  "atlases": [
+    {
+      "path": "chars/scorpion/Scorpion's_Ending.00.webp",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "frames": [
+    {
+      "group": 0,
+      "number": 0,
+      "atlas": 0,
+      "x": 0,
+      "y": 0,
+      "width": 400,
+      "height": 254,
+      "offsetX": 200,
+      "offsetY": 0,
+      "palette": 0,
+      "colorDepth": 8
+    },
+    {
+      "group": 0,
+      "number": 1,
+      "atlas": 0,
+      "x": 400,
+      "y": 0,
+      "width": 400,
+      "height": 254,
+      "offsetX": 200,
+      "offsetY": 0,
+      "palette": 1,
+      "colorDepth": 8
+    },
+    {
+      "group": 0,
+      "number": 2,
+      "atlas": 0,
+      "x": 800,
+      "y": 0,
+      "width": 250,
+      "height": 128,
+      "offsetX": 125,
+      "offsetY": -15,
+      "palette": 2,
+      "colorDepth": 8
+    }
+  ],
+  "frameCount": 3
+}

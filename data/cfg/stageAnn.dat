@@ -1,0 +1,14 @@
+; ermaccer mugenhook - stage announcer
+; add sfx to system.snd
+;
+; format:
+;  a - stage id (use mugen number - 1)
+;  b - sound group id
+;  c - sound element id
+;
+;
+; defaults to first sound entry
+; random stage
+-1 100 4
+; Stage 1
+0 100 2

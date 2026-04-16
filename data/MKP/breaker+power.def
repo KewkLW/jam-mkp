@@ -1,0 +1,14 @@
+﻿[FNT v2]
+fntversion = 2,00
+name = "UMK3"
+
+[Def]
+Type = bitmap
+; Size of font: width, height.  Width is used for spaces.
+Size = 8,8
+; Spacing between font glyphs: width, height.
+Spacing = -1,16
+
+Offset = 0,0
+File = FIGHT.sff
+

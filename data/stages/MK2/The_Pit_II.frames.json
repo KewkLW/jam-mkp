@@ -1,0 +1,157 @@
+{
+  "source": "stages/MK2/The_Pit_II.sff",
+  "version": "v2",
+  "atlases": [
+    {
+      "path": "stages/MK2/The_Pit_II.00.webp",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "frames": [
+    {
+      "group": 0,
+      "number": 1,
+      "atlas": 0,
+      "x": 0,
+      "y": 0,
+      "width": 63,
+      "height": 51,
+      "offsetX": 0,
+      "offsetY": 0,
+      "palette": 0,
+      "colorDepth": 8
+    },
+    {
+      "group": 0,
+      "number": 2,
+      "atlas": 0,
+      "x": 63,
+      "y": 0,
+      "width": 1498,
+      "height": 67,
+      "offsetX": 749,
+      "offsetY": 0,
+      "palette": 1,
+      "colorDepth": 8
+    },
+    {
+      "group": 0,
+      "number": 3,
+      "atlas": 0,
+      "x": 0,
+      "y": 67,
+      "width": 1496,
+      "height": 62,
+      "offsetX": 748,
+      "offsetY": 0,
+      "palette": 2,
+      "colorDepth": 8
+    },
+    {
+      "group": 0,
+      "number": 4,
+      "atlas": 0,
+      "x": 0,
+      "y": 129,
+      "width": 1558,
+      "height": 945,
+      "offsetX": 779,
+      "offsetY": 0,
+      "palette": 3,
+      "colorDepth": 8
+    },
+    {
+      "group": 0,
+      "number": 5,
+      "atlas": 0,
+      "x": 0,
+      "y": 1074,
+      "width": 566,
+      "height": 16,
+      "offsetX": 283,
+      "offsetY": 0,
+      "palette": 4,
+      "colorDepth": 8
+    },
+    {
+      "group": 0,
+      "number": 6,
+      "atlas": 0,
+      "x": 566,
+      "y": 1074,
+      "width": 892,
+      "height": 52,
+      "offsetX": 446,
+      "offsetY": 0,
+      "palette": 5,
+      "colorDepth": 8
+    },
+    {
+      "group": 0,
+      "number": 7,
+      "atlas": 0,
+      "x": 0,
+      "y": 1126,
+      "width": 679,
+      "height": 14,
+      "offsetX": 339,
+      "offsetY": 0,
+      "palette": 6,
+      "colorDepth": 8
+    },
+    {
+      "group": 0,
+      "number": 8,
+      "atlas": 0,
+      "x": 679,
+      "y": 1126,
+      "width": 1037,
+      "height": 26,
+      "offsetX": 518,
+      "offsetY": 0,
+      "palette": 7,
+      "colorDepth": 8
+    },
+    {
+      "group": 0,
+      "number": 9,
+      "atlas": 0,
+      "x": 0,
+      "y": 1152,
+      "width": 499,
+      "height": 190,
+      "offsetX": 248,
+      "offsetY": 0,
+      "palette": 8,
+      "colorDepth": 8
+    },
+    {
+      "group": 0,
+      "number": 10,
+      "atlas": 0,
+      "x": 499,
+      "y": 1152,
+      "width": 1496,
+      "height": 38,
+      "offsetX": 748,
+      "offsetY": 0,
+      "palette": 9,
+      "colorDepth": 8
+    },
+    {
+      "group": 0,
+      "number": 11,
+      "atlas": 0,
+      "x": 0,
+      "y": 1342,
+      "width": 1496,
+      "height": 24,
+      "offsetX": 748,
+      "offsetY": 0,
+      "palette": 10,
+      "colorDepth": 8
+    }
+  ],
+  "frameCount": 11
+}

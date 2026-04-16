@@ -1,0 +1,178 @@
+; main border texture by Le@N
+; extra border texture by Izayoi Emi
+; frames by Izayoi Emi, Kostasishere
+; sample code by Emsi-D
+; text, scene coding by borg117
+
+[Info]
+localcoord = 400,254
+
+[SceneDef]
+spr = ../../data/ending/mk4_Ending.sff
+
+font1 = ../../font/MK3small.def
+
+startscene = 0
+
+[Scene 0]
+
+fadein.time = 60
+fadeout.time = 0
+
+bgm = ../../sound/Ending1.ogg
+bgm.loop = 1
+
+bg.name = Scene0bg
+
+end.time = 1140
+
+layerall.pos = 170,20
+
+layer2.font = 1,0,1
+layer2.text = " Of all people around Shao \n   Kahn, Reiko alone knew \n  the dangers one must be \n   prepared to face while \n making deals with deities \n     of a realm that once \nresurrected Reiko himself: \n       the Netherrealm."
+layer2.textdelay = 2
+layer2.offset = -1,54
+layer2.starttime = 60
+
+[Scene0bgDef]
+
+[Scene0bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene0bg Картинка]
+type = n
+spriteno = 1,1
+scalestart = 1,1
+start = 10,0
+
+[Scene0bg рамка0]
+type = n
+spriteno = 0,3
+scalestart = 1,1
+positionlink = 1
+mask = 1
+
+[Scene 1]
+
+bgm = ../../sound/Ending2.ogg
+bgm.loop = 1
+
+bg.name = Scene1bg
+
+end.time = 1080
+
+layerall.pos = 60,180
+
+layer2.font = 1,0,1
+layer2.text = "   His allegiance to the shadow brotherhood \nfalters when they mortally wound Shao Kahn \n   right in the middle of his battle with the \n  Earth realm's chosen warriors. Tossing his \n      latest debts aside, Reiko takes charge."
+layer2.textdelay = 2
+layer2.offset = -50,0
+layer2.starttime = 12
+
+[Scene1bgDef]
+
+[Scene1bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene1bg Картинка]
+type = n
+spriteno = 2,1
+scalestart = 1,1
+start = 0,0
+
+[Scene1bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+mask = 1
+
+[Scene1bg рамка2]
+type = n
+spriteno = 0,2
+scalestart = 1,1
+mask = 1
+
+[Scene 2]
+
+fadein.time = 0
+fadeout.time = 120
+
+bg.name = Scene2bg
+
+end.time = 1080
+
+layerall.pos = 60,175
+
+layer2.font = 1,0,1
+layer2.text = "He manages the Outworld's quick retreat for \n   a regroup and strikes back at the fallen \n   Elder God Shinnok and his minions with a \nsurprise attack. The rule of Shao Kahn might \nbe over, but a new era of conquest has begun. \n              All will bow to Reiko Kahn!"
+layer2.textdelay = 2
+layer2.offset = -47,0
+layer2.starttime = 12
+
+[Scene2bgDef]
+
+[Scene2bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene2bg Картинка]
+type = n
+spriteno = 3,1
+scalestart = 1,1
+start = 0,0
+
+[Scene2bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+mask = 1
+
+[Scene2bg рамка2]
+type = n
+spriteno = 0,2
+scalestart = 1,1
+mask = 1
+
+[Scene 3]
+
+bgm = ../../sound/Ending3.ogg
+bgm.loop = 0
+
+fadein.time = 0
+fadeout.time = 30
+
+;bg.name = Scene3bg
+
+end.time = 300
+
+layerall.pos = 200,120
+
+layer1.font = 1,0,0
+layer1.text = " Reiko will return \n with a new \nMortal Kombat!"
+
+[Scene 4]
+
+end.time = 24
+
+layerall.pos = 200,120
+
+layer2.font = 1,0,0,120,0,0
+layer2.text = "P. S. : Reiko's blood reigns!"
+layer2.offset = 0,130

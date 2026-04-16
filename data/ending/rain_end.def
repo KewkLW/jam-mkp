@@ -1,0 +1,188 @@
+; main border texture by Le@N
+; extra border texture by Izayoi Emi
+; extra frames by Izayoi Emi, Max Arturo
+; sample code by Emsi-D
+; BG edits, scene coding by borg117
+
+[Info]
+localcoord = 400,254
+
+[SceneDef]
+spr = ../../data/ending/MKT_Ending.sff
+
+font1 = ../../font/MK3small.def
+
+startscene = 0
+
+[Scene 0]
+
+fadein.time = 60
+fadeout.time = 0
+
+bgm = ../../sound/Ending1.ogg
+bgm.loop = 1
+
+bg.name = Scene0bg
+
+end.time = 1140
+
+layerall.pos = 170,20
+
+layer2.font = 1,0,1
+layer2.text = "    Rain fights valiently \n    for the emperor Shao \n    Kahn. But it would be \nKahn's own step daughter, \n the Princess Kitana, who\n  turns Rain against him. \nLike Kitana, Rain's origins \n    also come from their \n former realm of Edenia."
+layer2.textdelay = 2
+layer2.offset = 0,47
+layer2.starttime = 60
+
+[Scene0bgDef]
+
+[Scene0bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene0bg Картинка]
+type = n
+spriteno = 2,23
+scalestart = 1,1
+start = 10,0
+
+[Scene0bg рамка0]
+type = n
+spriteno = 0,3
+scalestart = 1,1
+positionlink = 1
+mask = 1
+
+[Scene 1]
+
+bgm = ../../sound/Ending2.ogg
+bgm.loop = 1
+
+bg.name = Scene1bg
+
+end.time = 1080
+
+layerall.pos = 60,180
+
+layer2.font = 1,0,1
+layer2.text = "He learns that his father was once a general \n   in Edenia's army and died at the hands of \n Shao Kahn himself. Enraged at the truth of \n   his history, Rain joins Kitana in aligning \n           with the Earth realm warriors."
+layer2.textdelay = 2
+layer2.offset = -51,0
+layer2.starttime = 12
+
+[Scene1bgDef]
+
+[Scene1bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene1bg Картинка]
+type = n
+spriteno = 1,23
+scalestart = 1,1
+start = 0,0
+
+[Scene1bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+start = -3,0
+mask = 1
+maskwindow = 0,0,400,254
+
+[Scene1bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+start = 3,0
+mask = 1
+maskwindow = -400,0,0,254
+
+[Scene1bg рамка2]
+type = n
+spriteno = 0,2
+scalestart = 1,1
+mask = 1
+
+[Scene 2]
+
+fadein.time = 0
+fadeout.time = 120
+
+bg.name = Scene2bg
+
+end.time = 1080
+
+layerall.pos = 60,175
+
+layer2.font = 1,0,1
+layer2.text = "    But his allegiance comes under question \nwhen he mysteriously disappears during an \n  extermination squad attack. To prove his \n  loyalty, he embarked on a suicide mission \n to destroy Shao Kahn and end the menace \n                     once and for all."
+layer2.textdelay = 2
+layer2.offset = -45,0
+layer2.starttime = 12
+
+[Scene2bgDef]
+
+[Scene2bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene2bg Картинка]
+type = n
+spriteno = 3,23
+scalestart = 1,1
+start = 0,0
+
+[Scene2bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+start = -3,0
+mask = 1
+maskwindow = 0,0,400,254
+
+[Scene2bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+start = 3,0
+mask = 1
+maskwindow = -400,0,0,254
+
+[Scene2bg рамка2]
+type = n
+spriteno = 0,2
+scalestart = 1,1
+mask = 1
+
+[Scene 3]
+
+bgm = ../../sound/Ending3.ogg
+bgm.loop = 0
+
+fadein.time = 0
+fadeout.time = 30
+
+;bg.name = Scene3bg
+
+end.time = 300
+
+layerall.pos = 200,120
+
+layer1.font = 1,0,0;,255,0,0
+layer1.text = " Rain will return \n for a new \nMortal Kombat?"

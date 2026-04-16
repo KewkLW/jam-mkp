@@ -1,0 +1,69 @@
+; original scorpion by MKP Team
+; UMK3 arcade sprites ripped by Fly
+; UMK3 sound rips by Le@N
+; fire effects by PhoboSS, Bleed aka gabe678
+; bio pic based on work by Eddie Blackrose
+; extra frames by Leandro
+; MKM sound rips, compiled & updated by borg117
+
+;-------------------------------------------
+[Info]
+;-------------------------------------------
+
+name         = "scorpion"
+displayname  = "Scorpion"
+versiondate  = 
+mugenversion = 1.0
+pal.defaults = 1,2
+localcoord = 400,254
+;-------------------------------------------
+
+[Files]
+cmd      = 1.cmd
+cns      = 1.cns
+st       = 1.cns
+st2      = sp.st
+st3      = ../../data/MKP/bmoves.st
+st4      = ../../data/MKP/Pit.st
+st5      = ../../data/MKP/Fatality.st
+st6      = Finishers.st
+st7      = kombos.st
+st8      = brutality.st
+stcommon = common1.cns
+sprite   = 1.sff
+anim     = 1.air
+sound    = 1.snd
+pal1     = scorpion_default.act
+pal2     = scorpion_alter.act
+pal3     = scorpion_bone.act
+pal4     = scorpion_mk4.act
+pal5     = scorpion_gold.act
+pal6     = scorpion_red.act
+pal7     = scorpion_default_A.act
+pal8     = scorpion_alter_A.act
+pal9     = scorpion_bone_A.act
+pal10    = scorpion_mk4_A.act
+pal11    = scorpion_gold_A.act
+pal12    = scorpion_red_A.act
+
+[Palette Keymap]
+a = 1
+b = 6
+c = 2
+x = 4
+y = 3
+z = 5
+a2 = 7
+b2 = 12
+c2 = 8
+x2 = 10
+y2 = 9
+z2 = 11
+;-------------------------------------------
+[Arcade]
+;-------------------------------------------
+
+intro.storyboard  = intro.def
+ending.storyboard = ../../data/ending/scorpion_end.def
+
+;-------------------------------------------

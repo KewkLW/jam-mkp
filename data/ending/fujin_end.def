@@ -1,0 +1,168 @@
+; main border texture by Le@N
+; extra border texture by Izayoi Emi
+; extra frames by Izayoi Emi
+; sample code by Emsi-D
+; text, scene coding by borg117
+
+[Info]
+localcoord = 400,254
+
+[SceneDef]
+spr = ../../data/ending/mk4_Ending.sff
+
+font1 = ../../font/MK3small.def
+
+startscene = 0
+
+[Scene 0]
+
+fadein.time = 60
+fadeout.time = 0
+
+bgm = ../../sound/Ending1.ogg
+bgm.loop = 1
+
+bg.name = Scene0bg
+
+end.time = 1140
+
+layerall.pos = 170,20
+
+layer2.font = 1,0,1
+layer2.text = "Tired and frustrated of \n  waiting for the Elder \n  Gods' approval, Fujin \n  rushed into battle to \naid Raiden in defending \n      the Earth realm."
+layer2.textdelay = 2
+layer2.offset = 9,65
+layer2.starttime = 60
+
+[Scene0bgDef]
+
+[Scene0bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene0bg Картинка]
+type = n
+spriteno = 1,2
+scalestart = 1,1
+start = 10,0
+
+[Scene0bg рамка0]
+type = n
+spriteno = 0,3
+scalestart = 1,1
+positionlink = 1
+mask = 1
+
+[Scene 1]
+
+bgm = ../../sound/Ending2.ogg
+bgm.loop = 1
+
+bg.name = Scene1bg
+
+end.time = 1080
+
+layerall.pos = 60,180
+
+layer2.font = 1,0,1
+layer2.text = "       In doing so, he too had to refuse his \n immortality for the sake of his homeworld. \nAlthough now mortal, the combined power of \n  two gods is just enough to stop Shao Kahn \n          and his conquest of the realms."
+layer2.textdelay = 2
+layer2.offset = -45,0
+layer2.starttime = 12
+
+[Scene1bgDef]
+
+[Scene1bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene1bg Картинка]
+type = n
+spriteno = 2,2
+scalestart = 1,1
+start = 0,0
+
+[Scene1bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+mask = 1
+
+[Scene1bg рамка2]
+type = n
+spriteno = 0,2
+scalestart = 1,1
+mask = 1
+
+[Scene 2]
+
+fadein.time = 0
+fadeout.time = 120
+
+bg.name = Scene2bg
+
+end.time = 1080
+
+layerall.pos = 60,175
+
+layer2.font = 1,0,1
+layer2.text = "After their victory, Fujin willingly returns \n  to the Elder Gods to claim his punishment. \n Instead, they reveal that Raiden has been \n   elevated to the Elder God status: so now \n        the Earth needs a new protector. \n      Raiden chose Fujin as his successor."
+layer2.textdelay = 2
+layer2.offset = -42,0
+layer2.starttime = 12
+
+[Scene2bgDef]
+
+[Scene2bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene2bg Картинка]
+type = n
+spriteno = 3,2
+scalestart = 1,1
+start = 0,0
+
+[Scene2bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+mask = 1
+
+[Scene2bg рамка2]
+type = n
+spriteno = 0,2
+scalestart = 1,1
+mask = 1
+
+[Scene 3]
+
+bgm = ../../sound/Ending3.ogg
+bgm.loop = 0
+
+fadein.time = 0
+fadeout.time = 30
+
+;bg.name = Scene3bg
+
+end.time = 300
+
+layerall.pos = 200,120
+
+layer1.font = 1,0,0
+layer1.text = " Fujin will return \n for a new \nMortal Kombat!"

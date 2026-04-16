@@ -1,0 +1,127 @@
+﻿[Info]
+localcoord = 400,254
+
+[SceneDef]
+spr = ../../data/ending/intro.sff
+
+font1 = ../../font/MK3small.def
+
+startscene = 0
+
+[Scene 0]
+
+fadein.time = 60
+fadeout.time = 0
+
+bgm = ../../sound/Ending1.ogg
+bgm.loop = 1
+
+bg.name = Scene0bg
+
+end.time = 1140
+
+layerall.pos = 0,175
+
+layer2.font = 1,0,1
+layer2.text = "   after saving the souls of chosen warriors \nwith the rest of his power, raiden travels to \n  the heavens for audience of the elder gods. \n   athough he fails to convince them in kahn \n   breaking their sacred rules, they at least \n  allow a new tournament to win earth back."
+layer2.textdelay = 2
+layer2.offset = 12,0
+layer2.starttime = 60
+
+[Scene0bgDef]
+
+[Scene0bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene0bg Картинка]
+type = n
+spriteno = 1,18
+scalestart = 1,1
+start = 0,22
+
+[Scene0bg рамка1]
+type = n
+spriteno = 0,2
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene0bg рамка2]
+type = n
+spriteno = 0,3
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene 1]
+
+fadeout.time = 30
+
+bgm = ../../sound/Ending2.ogg
+bgm.loop = 1
+
+bg.name = Scene1bg
+
+end.time = 1080
+
+layerall.pos = 170,20
+
+layer2.font = 1,0,1
+layer2.text = "As the sworn protector of \n  the Earth, Raiden finds \n himself weakened by the \nEarth-Outworld merge. The \n  thunder god transforms \n into a mortal in order to \nexist once again on Earth \n  and fight on the side of \nhis human comrades - this \n time risking his place in \n   the pantheon of gods, \n   and giving up his own\n          immortality."
+layer2.textdelay = 2
+layer2.offset = 1,23
+layer2.starttime = 12
+
+[Scene1bgDef]
+
+[Scene1bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene1bg фон]
+type = n
+spriteno = 2,1
+scalestart = 1,1
+start = 10,0
+
+[Scene1bg Картинка]
+type = n
+spriteno = 3,27
+scalestart = 1,1
+positionlink = 1
+mask = 1
+
+[Scene1bg рамка0]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+positionlink = 1
+mask = 1
+
+[Scene 2]
+
+bgm = ../../sound/Ending3.ogg
+bgm.loop = 0
+
+fadein.time = 0
+fadeout.time = 60
+
+end.time = 300
+
+layerall.pos = 200,128
+
+layer1.font = 1,0,0
+layer1.text = "Now the kombat continues..."

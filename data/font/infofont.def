@@ -1,0 +1,11 @@
+﻿[FNT v2]
+fntversion = 2,00
+name = "infofont"
+
+[Def]
+Type = bitmap
+BankType = palette
+Size = 0,0
+Spacing = 0,20
+Offset = 0,0
+File = infofont.sff

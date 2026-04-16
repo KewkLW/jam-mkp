@@ -1,0 +1,69 @@
+; original kano by MKP Team
+; MK3 arcade sprites ripped by Fly
+; MK2, MK3 sound rips by Le@N
+; new sound effect rips by PhoboSS, ThaRealest
+; smoke effects by PhoboSS
+; compiled & updated by borg117
+
+;-------------------------------------------
+[Info]
+;-------------------------------------------
+
+name         = "kano"
+displayname  = "Kano"
+versiondate  = 15.09.2014
+mugenversion = 1.0
+pal.defaults = 1,2
+localcoord = 400,254
+;-------------------------------------------
+
+[Files]
+cmd      = 1.cmd
+cns      = 1.cns
+st       = 1.cns
+st2      = sp.st
+st3      = ../../data/MKP/bmoves.st
+st4      = ../../data/MKP/Pit.st
+st5      = ../../data/MKP/Fatality.st
+st6      = kombos.st
+st7	 = Finishers.st
+st8      = brutality.st
+stcommon = common1.cns
+sprite   = 1.sff
+anim     = kano.air
+sound    = 1.snd
+pal1     = kano_default.act
+pal2     = kano_deepblue.act
+pal3     = kano_gray.act
+pal4     = kano_sand.act
+pal5     = kano_military.act
+pal6     = kano_black.act
+pal7     = kano_darkred.act
+pal8     = kano_sky.act
+pal9     = kano_white_A.act
+pal10    = kano_purple.act
+pal11    = kano_beige.act
+pal12    = kano_noob.act
+
+[Palette Keymap]
+a = 1
+b = 6
+c = 2
+x = 4
+y = 3
+z = 5
+a2 = 7
+b2 = 12
+c2 = 8
+x2 = 10
+y2 = 9
+z2 = 11
+
+;-------------------------------------------
+[Arcade]
+;-------------------------------------------
+
+intro.storyboard  = intro.def
+ending.storyboard = ../../data/ending/kano_end.def
+
+;-------------------------------------------

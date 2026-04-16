@@ -1,0 +1,1038 @@
+; border texture by Fly
+; Goro & Shang Tsung MK1 frame by Max Arturo
+; Liu Kang MK3 extra picture by Max Arturo
+; Kung Lao idle sprite by LeanDro
+; sample code by Emsi-D
+; text edits, new frames, scene coding by borg117
+
+[Info]
+localcoord = 400,254
+
+[SceneDef]
+spr = ../../data/ending/intro.sff
+snd = ../../data/MKP/credits.snd
+
+font1 = ../../font/MK3small.def
+
+startscene = 0
+
+[Scene 0]
+
+fadein.time = 30
+fadeout.time = 60
+
+end.time = 300
+
+layerall.pos = 200,130
+
+layer1.font = 1,0,0
+layer1.text = "There is no knowledge that is not power"
+
+[Scene 1]
+
+fadein.time = 60
+fadeout.time = 0
+
+bgm = ../../sound/intro1.ogg
+bgm.loop = 1
+bgm.loopstart = 106236
+
+bg.name = Scene1bg
+
+end.time = 1292
+
+layerall.pos = 0,175
+
+layer1.font = 1,0,1
+layer1.text = "Thousands of years ago an order of the wisest \nmen from the far east received a vision of the \n  dark realm known as the outworld. it was a \n  world ruled by chaos and a vicious emperor \n                     known as Shao kahn."
+layer1.textdelay = 2
+layer1.offset = 7,0
+layer1.starttime = 60
+
+[Scene1bgDef]
+
+[Scene1bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene1bg Картинка]
+type = n
+spriteno = 1,0
+scalestart = 1,1
+start = 0,22
+
+[Scene1bg рамка1]
+type = n
+spriteno = 0,2
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene1bg рамка2]
+type = n
+spriteno = 0,3
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene 2]
+
+bg.name = Scene2bg
+
+end.time = 1147
+
+layerall.pos = 0,175
+
+layer1.font = 1,0,1
+layer1.text = "They learned that travel between earth and \n     the new found realm would someday be \n      possible if the conditions were right. \n the conditions being the unbalancing of the \n   forces which keep our unstable universe \n              from collapsing onto itself."
+layer1.textdelay = 2
+layer1.offset = 12,0
+layer1.starttime = 12
+
+[Scene2bgDef]
+
+[Scene2bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene2bg Картинка]
+type = n
+spriteno = 1,1
+scalestart = 1,1
+start = 0,22
+
+[Scene2bg рамка1]
+type = n
+spriteno = 0,2
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene2bg рамка2]
+type = n
+spriteno = 0,3
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene 3]
+
+bg.name = Scene3bg
+
+end.time = 1147
+
+layerall.pos = 0,175
+
+layer1.font = 1,0,1
+layer1.text = "  Knowing that an outworld invasion was \n  imminent, the wise men appealed to the \n   elder gods. it was for this reason the \nelder gods created the tournament called \n                      mortal kombat."
+layer1.textdelay = 2
+layer1.offset = 24,0
+layer1.starttime = 12
+
+[Scene3bgDef]
+
+[Scene3bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene3bg Картинка]
+type = n
+spriteno = 1,2
+scalestart = 1,1
+start = 0,22
+
+[Scene3bg рамка1]
+type = n
+spriteno = 0,2
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene3bg рамка2]
+type = n
+spriteno = 0,3
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene 4]
+
+bg.name = Scene4bg
+
+end.time = 1147
+
+layerall.pos = 0,175
+
+layer1.font = 1,0,1
+layer1.text = "under the rule of sorcerer shang tsung, for \nnine generations mortal kombat was won by \noutworld's finest warrior - prince goro. the \n  earth was on the brink of its destruction \n  when a new generation of warriors were \n        victorious in defending the realm."
+layer1.textdelay = 2
+layer1.offset = 15,0
+layer1.starttime = 12
+
+[Scene4bgDef]
+
+[Scene4bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene4bg Картинка]
+type = n
+spriteno = 1,3
+scalestart = 1,1
+start = 0,22
+
+[Scene4bg рамка1]
+type = n
+spriteno = 0,2
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene4bg рамка2]
+type = n
+spriteno = 0,3
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene 5]
+
+bg.name = Scene5bg
+
+end.time = 1147
+
+layerall.pos = 0,175
+
+layer1.font = 1,0,1
+layer1.text = "the warrior monk, liu kang, would become \n    the new champion. but his victory was \n  short-lived as he and his comrades find \n   themselves lured into the outworld to \n        compete in a second tournament."
+layer1.textdelay = 2
+layer1.offset = 22,0
+layer1.starttime = 12
+
+[Scene5bgDef]
+
+[Scene5bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene5bg Картинка]
+type = n
+spriteno = 1,4
+scalestart = 1,1
+start = 0,22
+
+[Scene5bg рамка1]
+type = n
+spriteno = 0,2
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene5bg рамка2]
+type = n
+spriteno = 0,3
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene 6]
+
+bg.name = Scene6bg
+
+bgm = ../../sound/intro2.ogg
+bgm.loop = 1
+
+end.time = 1152
+
+layerall.pos = 0,175
+
+layer1.font = 1,0,1
+layer1.text = " little did they know that this second \n  tournament was merely a diversion, \na scheme devised by the dark emperor\n       to break the rules set forth \n                by the elder gods."
+layer1.textdelay = 2
+layer1.offset = 41,0
+layer1.starttime = 12
+
+[Scene6bgDef]
+
+[Scene6bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene6bg Картинка]
+type = n
+spriteno = 1,5
+scalestart = 1,1
+start = 0,22
+
+[Scene6bg рамка1]
+type = n
+spriteno = 0,2
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene6bg рамка2]
+type = n
+spriteno = 0,3
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene 7]
+
+bg.name = Scene7bg
+
+end.time = 1152
+
+layerall.pos = 0,175
+
+layer1.font = 1,0,1
+layer1.text = "  for centuries earth has used mortal kombat \n    to defend itself against the outworld. But, \n  kahn becomes frustrated by failed attempts \n  at taking earth through tournament battle. \nhe enacts a plan which began 10,000 years ago."
+layer1.textdelay = 2
+layer1.offset = 7,0
+layer1.starttime = 12
+
+[Scene7bgDef]
+
+[Scene7bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene7bg Картинка]
+type = n
+spriteno = 1,6
+scalestart = 1,1
+start = 0,22
+
+[Scene7bg рамка1]
+type = n
+spriteno = 0,2
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene7bg рамка2]
+type = n
+spriteno = 0,3
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene 8]
+
+bg.name = Scene8bg
+
+end.time = 1152
+
+layerall.pos = 0,175
+
+layer1.font = 1,0,1
+layer1.text = "During that time kahn had a queen. her name \n  was sindel and her young death was quite \nunexpected. Kahn's shadow priests, with the \n help of his new enigmatic allies, make it so \n   sindel's spirit can be reborn: not on the \n    outworld but on the earth realm itself."
+layer1.textdelay = 2
+layer1.offset = 11,0
+layer1.starttime = 12
+
+[Scene8bgDef]
+
+[Scene8bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene8bg Картинка]
+type = n
+spriteno = 1,7
+scalestart = 1,1
+start = 0,22
+
+[Scene8bg рамка1]
+type = n
+spriteno = 0,2
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene8bg рамка2]
+type = n
+spriteno = 0,3
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene 9]
+
+bg.name = Scene9bg
+
+end.time = 1152
+
+layerall.pos = 0,175
+
+layer1.font = 1,0,1
+layer1.text = "This unholy act gives shao kahn the power \nto step through the dimensional gates and \n  reclaim his queen, thus enabling him to \n         finally seize the earth realm."
+layer1.textdelay = 2
+layer1.offset = 24,0
+layer1.starttime = 12
+
+[Scene9bgDef]
+
+[Scene9bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene9bg Картинка]
+type = n
+spriteno = 1,8
+scalestart = 1,1
+start = 0,22
+
+[Scene9bg рамка1]
+type = n
+spriteno = 0,2
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene9bg рамка2]
+type = n
+spriteno = 0,3
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene 10]
+
+bg.name = Scene10bg
+
+end.time = 576
+
+layerall.pos = 0,175
+
+layer1.font = 1,0,1
+layer1.text = "  upon breaching the portal into earth, \nshao kahn slowly transforms the planet \n     into a part of the outworld itself."
+layer1.textdelay = 2
+layer1.offset = 30,0
+layer1.starttime = 12
+
+[Scene10bgDef]
+
+[Scene10bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene10bg Картинка]
+type = n
+spriteno = 1,9
+scalestart = 1,1
+start = 0,22
+
+[Scene10bg рамка1]
+type = n
+spriteno = 0,2
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene10bg рамка2]
+type = n
+spriteno = 0,3
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene 11]
+
+bg.name = Scene11bg
+
+end.time = 576
+
+layerall.pos = 0,175
+
+layer1.font = 1,0,1
+layer1.text = "kahn strips the earth of all human life, \n         claiming every soul as his own."
+layer1.textdelay = 2
+layer1.offset = 30,0
+layer1.starttime = 12
+
+[Scene11bgDef]
+
+[Scene11bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene11bg Картинка]
+type = n
+spriteno = 1,10
+scalestart = 1,1
+start = 0,22
+
+[Scene11bg рамка1]
+type = n
+spriteno = 0,2
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene11bg рамка2]
+type = n
+spriteno = 0,3
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene 12]
+
+bgm = ../../sound/intro3.ogg
+;bgm.loop = 0
+
+fadeout.time = 90
+
+bg.name = Scene12bg
+
+end.time = 2691;897
+
+layerall.pos = 0,175
+
+layer1.font = 1,0,1
+layer1.text = "but there are souls which kahn cannot take. \n  these souls belong to the warriors chosen \nto represent earth in a new mortal kombat."
+layer1.textdelay = 2
+layer1.offset = 14,0
+layer1.starttime = 12
+layer1.endtime = 673
+
+layer2.font = 1,0,1
+layer2.text = "the champion liu kang,"
+layer2.textdelay = 2
+layer2.offset = 25,0
+layer2.starttime = 690;900
+layer2.endtime = 2020
+
+layer3.font = 1,0,1
+layer3.text = "the monk kung lao,"
+layer3.textdelay = 2
+layer3.offset = 220,0
+layer3.starttime = 830;1040
+layer3.endtime = 2020
+
+layer4.font = 1,0,1
+layer4.text = "major jax briggs,"
+layer4.textdelay = 2
+layer4.offset = 23,15
+layer4.starttime = 970;1180
+layer4.endtime = 2020
+
+layer5.font = 1,0,1
+layer5.text = "lieutenant sonya blade,"
+layer5.textdelay = 2
+layer5.offset = 180,15
+layer5.starttime = 1110;1320
+layer5.endtime = 2020
+
+layer6.font = 1,0,1
+layer6.text = "the ninja sub-zero,"
+layer6.textdelay = 2
+layer6.offset = 20,30
+layer6.starttime = 1250;1460
+layer6.endtime = 2020
+
+layer7.font = 1,0,1
+layer7.text = "officer kurtis stryker,"
+layer7.textdelay = 2
+layer7.offset = 185,30
+layer7.starttime = 1390;1600
+layer7.endtime = 2020
+
+layer8.font = 1,0,1
+layer8.text = "nightwolf"
+layer8.textdelay = 2
+layer8.offset = 110,45
+layer8.starttime = 1530;1740
+layer8.endtime = 2020
+
+layer9.font = 1,0,1
+layer9.text = "and kabal."
+layer9.textdelay = 2
+layer9.offset = 200,45
+layer9.starttime = 1670;1880
+layer9.endtime = 2020
+
+layer10.font = 1,0,1
+layer10.text = "the fate of the world lies in their hands. \n  they must fight in order to stop kahn's \n      final attempt at taking the earth."
+layer10.textdelay = 2
+layer10.offset = 27,0
+layer10.starttime = 2032
+
+sound1.value = 1,11
+sound1.starttime = 698;908
+sound1.volumescale = 60
+
+sound2.value = 1,1
+sound2.starttime = 1670;1880
+sound2.volumescale = 60
+
+sound3.value = 3,5
+sound3.starttime = 1678;1888
+sound3.volumescale = 60
+
+sound4.value = 3,6
+sound4.starttime = 1390;1600
+sound4.volumescale = 60
+
+sound5.value = 1,5
+sound5.starttime = 1421;1631
+sound5.volumescale = 40
+
+sound6.value = 1,5
+sound6.starttime = 1433;1643
+sound6.volumescale = 40
+
+sound7.value = 1,5
+sound7.starttime = 1445;1655
+sound7.volumescale = 40
+
+sound8.value = 1,7
+sound8.starttime = 1461;1671
+sound8.volumescale = 40
+
+sound9.value = 3,4
+sound9.starttime = 1254;1464
+sound9.volumescale = 60
+
+sound10.value = 3,3
+sound10.starttime = 1534;1744
+sound10.volumescale = 60
+
+sound11.value = 1,6
+sound11.starttime = 1548;1758
+sound11.volumescale = 60
+
+sound12.value = 3,1
+sound12.starttime = 973;1183
+sound12.volumescale = 60
+
+sound13.value = 1,3
+sound13.starttime = 979;1189
+sound13.volumescale = 60
+
+sound14.value = 3,2
+sound14.starttime = 1113;1323
+sound14.volumescale = 60
+
+sound15.value = 3,0
+sound15.starttime = 847;1057
+sound15.volumescale = 80
+
+sound16.value = 1,5
+sound16.starttime = 904;1114
+sound16.volumescale = 30
+
+
+sound17.value = 2,0
+sound17.starttime = 690;900
+sound17.volumescale = 80
+
+sound18.value = 2,2
+sound18.starttime = 1670;1880
+
+sound19.value = 2,4
+sound19.starttime = 1390;1600
+
+sound20.value = 2,3
+sound20.starttime = 1250;1460
+
+sound21.value = 2,7
+sound21.starttime = 1530;1740
+
+sound22.value = 2,1
+sound22.starttime = 970;1180
+
+sound23.value = 2,5
+sound23.starttime = 1110;1320
+
+sound24.value = 2,6
+sound24.starttime = 830;1040
+
+
+[Scene12bgDef]
+
+[Scene12bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene12bg Картинка]
+type = n
+spriteno = 1,11
+scalestart = 1,1
+start = 0,22
+
+[Scene12bg рамка1]
+type = n
+spriteno = 0,2
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene12bg рамка2]
+type = n
+spriteno = 0,3
+tile = 1,0
+positionlink = 1
+trans = addalpha
+alpha = 180,0
+
+[Scene12bg liukang s]
+type = a
+actionno = 0
+start = -146,138
+scalestart = 0.67,-0.1
+trans = addalpha
+alpha = 0,90
+maskwindow = -400,0,400,150
+
+[Scene12bg kunglao s]
+type = a
+actionno = 7
+start = 143,139
+scalestart = 0.67,-0.1
+trans = addalpha
+alpha = 0,90
+maskwindow = -400,0,400,150
+
+[Scene12bg jax s]
+type = a
+actionno = 5
+start = 57,138
+scalestart = 0.67,-0.1
+trans = addalpha
+alpha = 0,90
+maskwindow = -400,0,400,150
+
+[Scene12bg sonya s]
+type = a
+actionno = 6
+start = 99,139
+scalestart = 0.67,-0.1
+trans = addalpha
+alpha = 0,90
+maskwindow = -400,0,400,150
+
+[Scene12bg subzero s]
+type = a
+actionno = 3
+start = -27,138
+scalestart = 0.67,-0.1
+trans = addalpha
+alpha = 0,90
+maskwindow = -400,0,400,150
+
+[Scene12bg stryker s]
+type = a
+actionno = 2
+start = -64,138
+scalestart = 0.67,-0.1
+trans = addalpha
+alpha = 0,90
+maskwindow = -400,0,400,150
+
+[Scene12bg nightwolf s]
+type = a
+actionno = 4
+start = 12,138
+scalestart = 0.67,-0.1
+trans = addalpha
+alpha = 0,90
+maskwindow = -400,0,400,150
+
+[Scene12bg kabal s]
+type = a
+actionno = 1
+start = -104,138
+scalestart = 0.67,-0.1
+trans = addalpha
+alpha = 0,90
+maskwindow = -400,0,400,150
+
+[Scene12bg рамка3]
+type = n
+spriteno = 0,2
+tile = 1,0
+start = 0,22
+trans = addalpha
+alpha = 180,0
+
+[Scene12bg liukang]
+type = a
+actionno = 0
+start = -146,138
+scalestart = 0.67,0.67
+
+[Scene12bg kunglao]
+type = a
+actionno = 7
+start = 143,139
+scalestart = 0.67,0.67
+
+[Scene12bg jax]
+type = a
+actionno = 5
+start = 57,138
+scalestart = 0.67,0.67
+
+[Scene12bg sonya]
+type = a
+actionno = 6
+start = 99,139
+scalestart = 0.67,0.67
+
+[Scene12bg subzero]
+type = a
+actionno = 3
+start = -27,138
+scalestart = 0.67,0.67
+
+[Scene12bg stryker]
+type = a
+actionno = 2
+start = -64,138
+scalestart = 0.67,0.67
+
+[Scene12bg nightwolf]
+type = a
+actionno = 4
+start = 12,138
+scalestart = 0.67,0.67
+
+[Scene12bg kabal]
+type = a
+actionno = 1
+start = -104,138
+scalestart = 0.67,0.67
+
+[Scene12bg рамка4]
+type = n
+spriteno = 0,3
+tile = 1,0
+start = 0,22
+trans = addalpha
+alpha = 180,0
+
+[Begin Action 0]
+10,0, 0,0, 694
+10,1, 0,0, 4
+10,2, 0,0, 4
+10,3, 0,0, 4
+10,4, 0,0, 4
+10,5, 0,0, 4
+10,6, 0,0, 4
+10,7, 0,0, 4
+10,8, 0,0, 4
+10,9, 0,0, 4
+10,10, 0,0, 4
+10,11, 0,0, 4
+10,12, 0,0, 4
+10,13, 0,0, 12
+10,12, 0,0, 6
+10,11, 0,0, 6
+10,10, 0,0, 6
+10,9, 0,0, 6
+10,8, 0,0, -1
+
+[Begin Action 1]
+11,0, 0,0, 1670
+11,1, 0,0, 2
+11,2, 0,0, 6
+11,3, 0,0, 6
+11,4, 0,0, 6
+11,5, 0,0, 6
+11,6, 0,0, 6
+11,7, 0,0, 6
+11,8, 0,0, 6
+11,9, 0,0, 6
+11,10, 0,0, 6
+11,11, 0,0, 4
+11,12, 0,0, 4
+11,13, 0,0, 4
+11,14, 0,0, 4
+11,15, 0,0, 4
+11,16, 0,0, 4
+11,17, 0,0, 4
+11,18, 0,0, 4
+11,19, 0,0, 4
+11,20, 0,0, 4
+11,11, 0,0, -1
+
+[Begin Action 2]
+12,15, 0,0, 1390
+12,13, 0,0, 3
+12,0, 0,0, 4
+12,1, 0,0, 4
+12,2, 0,0, 4
+12,3, 0,0, 4
+12,4, 0,0, 6
+12,5, 0,0, 6
+12,6, 0,0, 6
+12,7, 0,0, 6
+12,8, 0,0, 6
+12,9, 0,0, 6
+12,10, 0,0, 6
+12,5, 0,0, 6
+12,11, 0,0, 4
+12,12, 0,0, 4
+12,13, 0,0, 4
+12,14, 0,0, 4
+12,15, 0,0, -1
+
+[Begin Action 3]
+13,0, 0,0, 1250
+13,1, 0,0, 3
+13,2, 0,0, 7
+13,3, 0,0, 7
+13,4, 0,0, -1
+
+[Begin Action 4]
+14,0, 0,0, 1530
+14,1, 0,0, 5
+14,2, 0,0, 5
+14,3, 0,0, 8
+14,4, 0,0, 7
+14,5, 0,0, 7
+14,6, 0,0, -1
+
+[Begin Action 5]
+15,0, 0,0, 970
+15,1, 0,0, 3
+15,2, 0,0, 3
+15,3, 0,0, 3
+15,4, 0,0, 9
+15,5, 0,0, 6
+15,6, 0,0, 6
+15,7, 0,0, 6
+15,8, 0,0, 6
+15,9, 0,0, -1
+
+[Begin Action 6]
+16,8, 0,0, 1110
+16,0, 0,0, 4
+16,1, 0,0, 4
+16,2, 0,0, 4
+16,3, 0,0, 18
+16,4, 0,0, 4
+16,5, 0,0, 4
+16,6, 0,0, 4
+16,7, 0,0, 4
+16,8, 0,0, -1
+
+[Begin Action 7]
+17,0, 0,0, 830
+17,1, 0,0, 5
+17,2, 0,0, 7
+17,3, 0,0, 5
+17,4, 0,0, 5
+17,5, 0,0, 12
+17,6, 0,0, 5
+17,7, 0,0, 5
+17,8, 0,0, 5
+17,9, 0,0, 5
+17,10, 0,0, 4
+17,13, 0,0, 4
+17,14, 0,0, 4
+17,15, 0,0, 4
+17,16, 0,0, 4
+17,11, 0,0, 7
+17,12, 0,0, -1
+
+[Scene 99]
+
+bgm = ../../sound/intro4.ogg;gong.ogg
+bgm.loop = 0
+
+fadein.time = 0
+fadeout.time = 30
+
+end.time = 300
+
+layerall.pos = 200,130
+
+layer1.font = 1,0,0;,255,0,0
+layer1.text = "now the Kombat begins"

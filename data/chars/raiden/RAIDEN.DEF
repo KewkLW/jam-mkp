@@ -1,0 +1,72 @@
+; original raiden by MKP Team
+; MK2 arcade sprites ripped by Fly
+; MK2, MK3 sound rips by Le@N
+; MK4 sound rips by ThaRealest
+; new voice fx by PhoboSS
+; lightning/spark sound effects by Orn'Cayosin
+; run sprites by MaxArturo, MK1 fatality sprites by Faust (a.k.a. SpoR)
+; VS sprite by MaxArturo, bio picture by EddieMattos
+; MKT sprite redrawings by XTh@wk of MKTX team
+; DarkRaiden palettes inspired by BlackCyraxCO, Japa & Bruno
+; color separation, lightning edits by borg117
+; NOTE!! there is a special palette 'for spriters' for sprite export!
+
+
+[Info]
+name = "raiden"
+displayname = "Raiden"
+versiondate = 30,12,2014
+mugenversion = 1.0
+pal.defaults = 1,2  
+localcoord = 400,254 
+
+[Files]
+stcommon = common1.cns     ;Common states
+sprite   = 1.sff   ;Sprite
+anim     = Raiden.air   ;Animation
+sound   = Raiden.snd   ;Sound
+cmd      = Raiden.cmd   ;Command set
+cns      = 1.cns   ;Constants
+st       = 1.cns   ;States
+st2      = sp.st ;Specials
+st3      = ../../data/MKP/bmoves.st ;basics
+st4      = ../../data/MKP/Pit.st
+st5      = ../../data/MKP/Fatality.st
+st6      = Finishers.st
+st7      = kombos.st
+st8      = brutality.st
+pal1     = raiden_default.act   ;Palettes 
+pal2     = raiden_red.act
+pal3     = raiden_white.act
+pal4     = raiden_blue.act
+pal5     = raiden_gray.act
+pal6     = raiden_black.act
+pal7     = raiden_darkblue.act   ;alt Palettes 
+pal8     = raiden_darkred.act
+pal9     = raiden_reverse.act
+pal10    = raiden_darkcyan.act
+pal11    = raiden_darkwhite.act
+pal12    = raiden_shadowblaster.act
+
+
+[Palette Keymap]
+a = 1
+b = 6
+c = 2
+x = 4
+y = 3
+z = 5
+a2 = 7
+b2 = 12
+c2 = 8
+x2 = 10
+y2 = 9
+z2 = 11
+
+
+
+[Arcade]
+intro.storyboard = intro.def
+ending.storyboard = ../../data/ending/raiden_end.def
+
+

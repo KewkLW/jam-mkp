@@ -1,0 +1,40 @@
+{
+  "source": "font/infofont.sff",
+  "version": "v2",
+  "atlases": [
+    {
+      "path": "font/infofont.00.webp",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "frames": [
+    {
+      "group": 0,
+      "number": 35,
+      "atlas": 0,
+      "x": 0,
+      "y": 0,
+      "width": 585,
+      "height": 290,
+      "offsetX": 0,
+      "offsetY": 0,
+      "palette": 0,
+      "colorDepth": 32
+    },
+    {
+      "group": 0,
+      "number": 70,
+      "atlas": 0,
+      "x": 585,
+      "y": 0,
+      "width": 139,
+      "height": 20,
+      "offsetX": 0,
+      "offsetY": 0,
+      "palette": 0,
+      "colorDepth": 32
+    }
+  ],
+  "frameCount": 2
+}

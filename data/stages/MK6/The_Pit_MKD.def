@@ -1,0 +1,218 @@
+﻿; Аrena : The Pit MKD
+; Author: ElDavex911
+; Models: 972OTeV
+; Clouds: Spor
+; MK1 Pit: Fly
+
+[Info]
+Name = "Th3_P1t_MKD"
+Displayname = "The Pit MKD"
+Mugenversion = 1.1
+
+[Camera]
+boundleft = -320
+boundright = 320
+boundhigh = -12
+boundlow = 1600
+tension = 97
+verticalfollow = .1
+overdrawhigh = 20
+overdrawlow = 20
+
+[PlayerInfo]
+p1startx = -96
+p1starty = N/A
+p1facing = 1
+p2startx = 94
+p2starty = N/A
+p2facing = -1
+leftbound = -1400
+rightbound = 1400
+
+[Bound]
+screenleft = 47
+screenright = 47
+
+[StageInfo]
+zoffset = 241
+autoturn = 1
+resetBG = 1
+localcoord = 400,254
+
+[Shadow]
+intensity = 100
+yscale = .23
+xshear = -.30
+
+
+[Music]
+bgmusic = sound/MK6/mk6_Lower_Mines.ogg
+bgmloopstart = 000245551
+bgmloopend = -1;001417793
+
+
+[BGdef]
+spr = The_Pit_MKD.sff
+bgclearcolor = 255,0,255
+
+[BG Cielo]
+type = normal
+spriteno = 1,0
+delta = 0,1
+start = 0,222;180
+scalestart = .759,.759
+mask = 1
+
+[BG Cielo]
+type = normal
+spriteno = 1,0
+delta = 0,1
+start = 0,180
+scalestart = .759,.759
+mask = 1
+
+[BG Luna pero con glow] ; es como la luna pero con glow
+type = normal
+spriteno = 3,2
+delta = 0,1
+trans = add
+start = -150,25
+mask = 1
+
+[BG Nubes 2]
+type = parallax
+spriteno = 4,1
+velocity = .107,0
+delta = 0,1
+start = -461,27
+tile = 1,0
+width = 400,250
+scalestart = 1,.5
+trans = add
+mask = 1
+
+[BG Luna]
+type = normal
+spriteno = 3,1
+delta = 0,1
+start = -150,25
+trans = addalpha
+alpha = 256,30
+mask = 1
+
+[BG Nubes 1]
+type = parallax
+spriteno = 4,0
+velocity = .103,0
+delta = 0,1
+start = -299,67
+width = 400,250
+scalestart = 1,.5
+tile = 1,0
+trans = add
+mask = 1
+
+[BG nubes 3]
+type = parallax
+spriteno = 4,2
+velocity = .195,0
+delta = 0,1
+start = -353,160
+width = 400,250
+scalestart = 1,.5
+tile = 1,0
+trans = addalpha
+alpha = 168,256
+mask = 1
+
+[BG Puente]
+type = normal
+spriteno = 2,0
+delta = .0559,1
+start = 0,43
+scalestart = .459,.459
+mask = 1
+
+[BG Niebla]
+type = normal
+spriteno = 3,0
+delta = .0559,1
+start = 0,93
+velocity = .187,0
+tile = 1,0
+trans = addalpha
+alpha = 128,256
+mask = 1
+
+;=============================================================
+
+[BG Pilar Atras IZQ]
+type = normal
+spriteno = 0,2
+delta = 1.6,1
+start = -600,320;335
+scalestart = .4,.4
+mask = 1
+
+[BG Pilar Atras DER]
+type = normal
+spriteno = 0,2
+delta = 1.6,1
+start = 600,320;335
+scalestart = .6,.6
+mask = 1
+
+[BG Pilar MEDIO]
+type = normal
+spriteno = 0,2
+delta = 1.6,1
+start = 0,300
+scalestart = .5,.5
+mask = 1
+
+[BG Pilar Frente IZQ]
+type = normal
+spriteno = 0,2
+delta = 1.6,1
+start = -550,340
+scalestart = .6,.6
+mask = 1
+
+[BG Pilar Frente DER]
+type = normal
+spriteno = 0,2
+delta = 1.6,1
+start = 450,340
+scalestart = .6,.6
+mask = 1
+
+[BG Piso]
+type = parallax
+spriteno = 0,0
+delta = .36,1
+start = 0,335
+scalestart = 3,.18
+width = 150,680
+mask = 1
+
+[BG Borde]
+type = normal
+spriteno = 0,1
+delta = 1.6,1
+start = 0,365
+tile = 1,0
+scalestart = .859,.859
+mask = 1
+
+;=============================================================
+
+[BG Filtro]
+type = normal
+spriteno = 99,0
+delta = 1,1
+start = 0,0
+tile = 1,1
+trans = sub
+layerno = 1
+[Begin Action 1]
+4,2, 0,0, 10, , AS128D256

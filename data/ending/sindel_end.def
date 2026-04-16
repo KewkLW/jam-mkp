@@ -1,0 +1,172 @@
+; main border texture by Le@N
+; extra border texture by Izayoi Emi
+; extra ending frame by Izayoi Emi
+; sample code by Emsi-D
+; bg and frame edits, scene coding by borg117
+
+[Info]
+localcoord = 400,254
+
+
+[SceneDef]
+spr = ../../data/ending/MKT_Ending.sff
+
+font1 = ../../font/MK3small.def
+
+[Scene 0]
+
+fadein.time = 60
+fadeout.time = 0
+
+bgm = ../../sound/Ending1.ogg
+bgm.loop = 1
+
+bg.name = Scene0bg
+
+end.time = 600
+
+layerall.pos = 60,180
+
+layer2.font = 1,0,1
+layer2.text = "Sindel receives visions of her true past \n        and turns against Shao Kahn."
+layer2.textdelay = 2
+layer2.offset = -25,0
+layer2.starttime = 60
+
+[Scene0bgDef]
+
+[Scene0bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene0bg Картинка]
+type = n
+spriteno = 1,10
+scalestart = 1,1
+start = 0,0
+
+[Scene0bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+positionlink = 1
+mask = 1
+
+[Scene0bg рамка2]
+type = n
+spriteno = 0,2
+scalestart = 1,1
+positionlink = 1
+mask = 1
+
+[Scene 1]
+
+bg.name = Scene2bg
+
+end.time = 1020
+
+layerall.pos = 60,180
+
+layer2.font = 1,0,1
+layer2.text = "She discovers that her true king was named \n  Jerrod. They once had a daughter named \n   Kitana and ruled a realm called Edenia, \n   before Kahn took it away in their own \n                      Mortal Kombat."
+layer2.textdelay = 2
+layer2.offset = -43,0
+layer2.starttime = 12
+
+
+[Scene1bgDef]
+
+[Scene1bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene1bg Картинка]
+type = n
+spriteno = 2,10
+scalestart = 1,1
+start = 10,0
+
+[Scene1bg рамка0]
+type = n
+spriteno = 0,3
+scalestart = 1,1
+positionlink = 1
+mask = 1
+
+[Scene 2]
+
+bgm = ../../sound/Ending2.ogg
+bgm.loop = 1
+
+fadein.time = 0
+fadeout.time = 120
+
+bg.name = Scene1bg
+
+end.time = 1620
+
+layerall.pos = 170,20
+
+layer2.font = 1,0,1
+layer2.text = " He used Sindel as a pawn \nin his quest for Earth and \n  took Kitana as his own \ndaughter. But in defeating \n Shao Kahn, Sindel frees \nthe Earth. In doing so, she \nalso liberates Edenia and \n  insures a reunion with \n     her 10,000 year old \n      daughter - Kitana."
+layer2.textdelay = 2
+layer2.offset = 0,43
+layer2.starttime = 12
+
+[Scene2bgDef]
+
+[Scene2bg Бэкграунд]
+type = n
+spriteno = 0,0
+scalestart = 0.5,0.5
+start = 0,0
+tile = 1,1
+trans = addalpha
+alpha = 120,0
+
+[Scene2bg Картинка]
+type = n
+spriteno = 3,10
+scalestart = 1,1
+start = 0,0
+
+[Scene2bg рамка1]
+type = n
+spriteno = 0,1
+scalestart = 1,1
+positionlink = 1
+mask = 1
+
+[Scene2bg рамка2]
+type = n
+spriteno = 0,2
+scalestart = 1,1
+positionlink = 1
+mask = 1
+
+[Scene 3]
+
+bgm = ../../sound/Ending3.ogg
+bgm.loop = 0
+
+fadein.time = 0
+fadeout.time = 30
+
+;bg.name = Scene3bg
+
+end.time = 300
+
+layerall.pos = 200,120
+
+layer1.font = 1,0,0;,255,0,0
+layer1.text = "Sindel will return \nfor a new \nMortal Kombat!"

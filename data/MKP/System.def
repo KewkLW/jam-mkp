@@ -1,0 +1,1820 @@
+[Info]
+name = "MK Project by Borg117"
+author = "Bathory screenpack"
+versiondate = 25,11,2016
+mugenversion = 1.1
+localcoord = 400,254
+
+[Files]
+spr = system.sff
+snd = system.snd
+logo.storyboard = ending/logo.def
+intro.storyboard = ending/opening.def
+select = select.def
+fight = fight.def
+
+font1 = font/mk.fnt
+font2 = font/mk3-name1.fnt
+
+font3 = font/KombatZone.fnt
+font4 = font/NameWins.fnt
+
+font5 = font/umk3.def
+font6 = font/mk3.def
+font7 = font/name.fnt
+font8 = font/optionscreen.def
+font9 = font/infofont.def
+
+;(news/do not change)
+font0 = breaker+power.def
+
+
+
+[Music]
+title.bgm = sound/menu.ogg
+title.bgm.volume = 90
+title.bgm.loop = 1
+title.bgm.loopstart = 50000
+title.bgm.loopend = -1
+
+SELECT.BGM = sound/mkt_select_new.ogg
+select.bgm.volume = 70
+select.bgm.loop = 1
+select.bgm.loopstart = ;72000
+select.bgm.loopend = ;-1
+
+vs.bgm = 
+vs.bgm.volume = 
+vs.bgm.loop = 0
+vs.bgm.loopstart =
+vs.bgm.loopend = 
+
+victory.bgm = 
+victory.bgm.volume =
+victory.bgm.loop = 0
+victory.bgm.loopstart =
+victory.bgm.loopend = 
+
+[Title Info]
+fadein.time = 40
+fadeout.time = 60
+menu.pos = 200,210
+menu.item.font = 3,0,0, 100,100,100
+menu.item.active.font = 3,0,0, 255,255,0
+menu.item.spacing = 0,15
+
+menu.itemname.arcade = ""
+menu.itemname.versus = ""
+menu.itemname.teamarcade = "ARCADE"
+menu.itemname.teamversus = "VERSUS"
+menu.itemname.teamcoop = "CO-OP"
+menu.itemname.survival = "SURVIVAL"
+menu.itemname.survivalcoop = ""
+menu.itemname.training = "TRAINING"
+menu.itemname.watch = "WATCH"
+menu.itemname.options = "OPTION"
+menu.itemname.exit = "EXIT"
+
+
+menu.window.margins.y = 11, 18
+menu.window.visibleitems = 2
+menu.boxcursor.visible = 1     
+menu.boxcursor.coords = 0,0,0,0;-58,-10,57,2
+
+cursor.move.snd = 100,0
+cursor.done.snd = 100,4
+cancel.snd = 100,5
+
+[TitleBGdef]
+bgclearcolor = 0,0,0
+
+[TitleBG fondo]
+type  = anim
+actionno = 1
+start = 0,-21
+
+
+[TitleBG Towers]
+type  = anim
+actionno = 0
+mask = 1
+start = 0,254
+scalestart = 0.55,0.5
+
+[TitleBG]
+type  = anim
+actionno = 320
+start = 11,162
+scalestart = 0.5,0.5
+
+[TitleBG]
+type  = anim
+actionno = 321
+start = 11,162
+scalestart = -0.5,0.5
+
+[TitleBG]
+type  = anim
+actionno = 322
+start = 11,162
+scalestart = 0.5,0.5
+
+[TitleBG]
+type  = anim
+actionno = 323
+start = 11,162
+scalestart = -0.5,0.5
+
+[TitleBG]
+type  = normal
+spriteno = 308,25
+mask = 1
+start = -130,170
+SCALESTART = .3,.3
+
+[TitleBG]
+type  = anim
+actionno = 3
+start = -135,153
+scalestart = 0.5,0.5
+
+[TitleBG]
+type  = normal
+spriteno = 308,25
+mask = 1
+start = 130,170
+SCALESTART = -.3,.3
+
+[TitleBG]
+type  = anim
+actionno = 3
+start = 135,153
+scalestart = -0.5,0.5
+
+[TitleBG brillo]
+type  = anim
+actionno = 307
+start = 0,122
+scalestart = .7,.7
+
+
+[TitleBG brillo]
+type  = anim
+actionno = 308
+start = 0,122
+scalestart = -0.5,-0.5
+
+[TitleBG MKP trans]
+type  = normal
+spriteno = 302,1
+start = 0,244
+tile = 1,0
+trans = sub
+
+[TitleBG MKP M trans]
+type  = normal
+spriteno = 0,2
+start = -80,122
+scalestart = .75,.75
+trans = add1
+
+[TitleBG MKP K trans]
+type  = normal
+spriteno = 0,3
+start = 80,122
+scalestart = .75,.75
+trans = add
+
+[TitleBG MKP M]
+type  = normal
+spriteno = 0,4
+start = -80,122
+scalestart = .75,.75
+trans = add
+
+[TitleBG MKP M]
+type  = normal
+spriteno = 0,0
+mask = 1
+start = -80,122
+scalestart = .75,.75
+
+[TitleBG K trans]
+type  = normal
+spriteno = 0,5
+start = 80,122
+scalestart = .75,.75
+trans = add
+
+[TitleBG MKP K]
+type  = normal
+spriteno = 0,1
+mask = 1
+start = 80,122
+scalestart = .75,.75
+
+[TitleBG borde]
+type  = normal
+spriteno = 307,3
+start = 0,122
+trans= add
+scalestart = .22,.22
+
+[TitleBG MKP Logo]
+type  = normal
+spriteno = 305,0
+mask = 1
+start = 0,122
+scalestart = .22,.22
+
+[TitleBG PROJECT]
+type  = normal
+spriteno = 302,0
+mask = 1
+start = 0,40
+
+[TitleBG SEASON]
+type  = normal
+spriteno = 303,0
+mask = 1
+start = 165,150
+
+[TitleBG MARCO]
+type  = normal
+spriteno = 307,1
+mask = 1
+start = 0,245
+SCALESTART = .5,.35
+
+
+;[TitleBG Transición]
+;type  = anim
+;actionno = 4
+;layerno = 1
+
+[Infobox] ;(new in MUGEN 1.0)
+text.font = 9,0,1
+
+[Infobox Text] ;(new in MUGEN 1.0)
+#
+
+[Select Info]
+fadein.time = 30
+fadeout.time = 30
+rows = 10
+columns = 15
+wrapping = 1
+pos = 38,29
+showemptyboxes = 0
+moveoveremptyboxes = 0
+cell.size = 20,26
+cell.spacing = 2
+cell.bg.spr = 309,0
+cell.bg.scale = 0.5,0.5
+cell.random.spr = 309,1
+cell.random.scale = 0.5,0.5
+cell.random.switchtime = 3
+
+pushstart.active = 1
+pushstart.text = PRESS START\nTO JOIN
+pushstart.font = font/umk3.def
+pushstart.flash = 1
+pushstart.color.r = 255
+pushstart.color.g = 255
+pushstart.color.b = 255
+pushstart.scale.x = 1.5
+pushstart.scale.y = 1.5
+pushstart.p1.x = 200
+pushstart.p1.y = 500
+pushstart.p2.x = 1000
+pushstart.p2.y = 500
+pushstart.p1.align = 0
+pushstart.p2.align = 0
+pushstart.snd.group = 100
+pushstart.snd.index = 5
+
+p1.cursor.startcell = 1,1
+p1.cursor.active.anim = 160
+p1.cursor.active.scale = .5,.5
+p1.cursor.done.anim = 191
+p1.cursor.done.scale = .5,.5
+p1.cursor.move.snd = 100,8
+p1.cursor.done.snd = 100,1
+;p1.random.move.snd = 100,6
+p2.cursor.startcell = 1,13
+p2.cursor.active.anim = 170
+p2.cursor.active.scale = .5,.5
+p2.cursor.done.anim = 192
+p2.cursor.done.scale = .5,.5
+p2.cursor.blink = 1
+p2.cursor.move.snd = 100,9
+p2.cursor.done.snd = 100,3
+;p2.random.move.snd = 100,7
+random.move.snd.cancel = 0
+stage.move.snd = 100,7
+stage.done.snd = 100,1
+cancel.snd = 100,5
+face.draw.priority = 1
+portrait.spr = 9000,0
+portrait.offset = 0,0
+portrait.scale = 0.5,0.5
+
+
+title.offset = 
+title.font = 
+
+portrait.slide.reset = 1
+p1.face.spr = 9000,1
+p1.face.offset = 40,203
+p1.face.scale = .9,.9
+p1.face.facing = 1
+;p1.face.window = 30,0, 360,151
+
+p1.portrait.slide.speed = 7
+p1.portrait.axis = 0
+p1.portrait.slide.max.dist = 110
+
+
+p2.face.spr = 9000,1
+p2.face.offset = 360,203
+p2.face.scale = .9,.9
+p2.face.facing = -1
+;p2.face.window = 40,0, 370,151
+
+p2.portrait.slide.speed = -7
+p2.portrait.axis = 0
+p2.portrait.slide.max.dist = 290
+
+p1.name.offset = 186,239
+p1.name.font = 7,0,-1
+p1.name.spacing = 0,-11
+p1.name.layerno = 1
+p2.name.offset = 220,239
+p2.name.font = 7,0,1
+p2.name.spacing = 0,-11
+p2.name.layerno = 1
+
+stage.pos = 200,252
+stage.active.font = 3,0,0,255,255,0
+stage.active2.font = 3,0,0,255,255,0
+stage.done.font = 3,0,0,255,0,0
+
+
+teammenu.move.wrapping = 1
+p1.teammenu.pos = 10, 120
+p1.teammenu.bg.spr = 307,0
+p1.teammenu.bg.scale = .57,.57
+
+p1.teammenu.selftitle.font = 3,0, 1,0,70,255
+p1.teammenu.selftitle.text = "   GAME MODE"
+p1.teammenu.selftitle.offset = -7,1
+p1.teammenu.enemytitle.font = 3,0, 1,0,70,255
+p1.teammenu.enemytitle.text = "   GAME MODE"
+p1.teammenu.enemytitle.offset = -7,1
+p1.teammenu.move.snd = 100,6
+p1.teammenu.value.snd = 100,6
+p1.teammenu.done.snd = 100,1
+p1.teammenu.item.offset = 0,20
+p1.teammenu.item.spacing = 0,15
+p1.teammenu.item.font = 3,0, 1,90,90,90
+p1.teammenu.item.active.font = 3,0, 1;,0,0,255
+p1.teammenu.item.active2.font = 3,0, 1;,0,0,255
+
+p1.teammenu.item.cursor.offset = -30, 0
+p1.teammenu.item.cursor.spr = 
+p1.teammenu.value.icon.offset = 47,-10
+p1.teammenu.value.icon.anim = 180
+p1.teammenu.value.icon.scale = .25,.25
+p1.teammenu.value.empty.icon.offset = 47,-10
+p1.teammenu.value.empty.icon.spr = 312,9
+p1.teammenu.value.empty.icon.scale = .25,.25
+p1.teammenu.value.spacing = 17,0
+
+p2.teammenu.pos = 390, 120
+p2.teammenu.bg.spr = 307,0
+p2.teammenu.bg.offset = -102,0
+p2.teammenu.bg.scale = .57,.57
+
+p2.teammenu.selftitle.font = 3,0, -1,255,0,0
+p2.teammenu.selftitle.text = "GAME MODE   "
+p2.teammenu.selftitle.offset = 10,1
+p2.teammenu.enemytitle.font = 3,0, -1,255,0,0
+p2.teammenu.enemytitle.text = "GAME MODE   "
+p2.teammenu.enemytitle.offset = 10,1
+p2.teammenu.move.snd = 100,7
+p2.teammenu.value.snd = 100,7
+p2.teammenu.done.snd = 100,3
+p2.teammenu.item.offset = 0,20
+p2.teammenu.item.spacing = 0,15
+p2.teammenu.item.font = 3,0, -1,90,90,90
+p2.teammenu.item.active.font = 3,0, -1;,0,0,255
+p2.teammenu.item.active2.font = 3,0, -1;,0,0,255
+p2.teammenu.item.cursor.offset = 30, 0
+p2.teammenu.item.cursor.spr = 
+p2.teammenu.value.icon.offset = -47,-10
+p2.teammenu.value.icon.anim = 180
+p2.teammenu.value.icon.scale = .25,.25
+p2.teammenu.value.empty.icon.offset = -47,-10
+p2.teammenu.value.empty.icon.spr = 312,9
+p2.teammenu.value.empty.icon.scale = .25,.25
+p2.teammenu.value.spacing = -17,0
+
+[Begin Action 160] ;P1 active cursor
+160,0, 0,0, 30,, AS256D240
+160,1, 0,0, 6,, AS256D240
+160,2, 0,0, 6,, AS256D240
+160,3, 0,0, 6,, AS256D240
+160,2, 0,0, 6,, AS256D240
+160,1, 0,0, 6,, AS256D240
+
+[Begin Action 170] ;P2 active cursor
+170,0, 0,0, 30,, AS256D240
+170,1, 0,0, 6,, AS256D240
+170,2, 0,0, 6,, AS256D240
+170,3, 0,0, 6,, AS256D240
+170,2, 0,0, 6,, AS256D240
+170,1, 0,0, 6,, AS256D240
+
+[Begin Action 180] ; Dragon giratorio
+312,0, 0,0, 4
+312,1, 0,0, 4
+312,2, 0,0, 4
+312,3, 0,0, 4
+312,4, 0,0, 4
+312,5, 0,0, 4
+312,6, 0,0, 4
+312,7, 0,0, 4
+312,8, 0,0, 4
+
+[Begin Action 191] ;P1 Cursor Done
+310,0, 0,0, -1, , S
+
+[Begin Action 192] ;P2 Cursor Done
+310,1, 0,0, -1, , S
+
+;icon varations
+[Begin Action 9901]
+9901,0, 0,0, 3
+9901,1, 0,0, 3
+9901,2, 0,0, 3
+9901,3, 0,0, 3
+9901,4, 0,0, 3
+9901,5, 0,0, 3
+9901,6, 0,0, 3
+9901,7, 0,0, 3
+9901,8, 0,0, 3
+9000,0, 0,0, 3
+
+[SelectBGdef]
+
+[SelectBG]
+type  = normal
+spriteno = 503, 2
+tile = 1,1 
+
+[SelectBG]
+type  = normal
+spriteno = 200, 1
+start = 0,-50
+tile = 1,0
+trans = sub
+velocity = -.1,0
+scalestart = -1,-2
+
+[SelectBG]
+type  = normal
+spriteno = 200, 1
+start = 0,120
+tile = 1,0
+trans = add
+velocity = -.2,0
+
+[SelectBG]
+type  = normal
+spriteno = 302, 1
+start = 0,-100
+tile = 1,0
+trans = sub
+scalestart = 1,-1
+
+[SelectBG]
+type  = normal
+spriteno = 503, 3
+start = -159, 148
+mask = 1
+trans = sub
+scalestart = .25,.25
+[SelectBG]
+type  = normal
+spriteno = 503,3
+start = 159, 148
+mask = 1
+trans = sub
+scalestart = -.25,.25
+
+[SelectBG]
+type  = normal
+spriteno = 200, 0
+mask = 1
+start = 0, 9280
+scalestart = .5,.75;.5
+[SelectBG]
+type  = normal
+spriteno = 200, 0
+mask = 1
+start = 0, 9280
+scalestart = -0.5,.75;.5
+
+[SelectBG]
+type  = normal
+spriteno = 314, 0
+mask = 1
+start = 0,2049
+tile = 1,0
+scalestart = 1,2
+
+[SelectBG]
+type  = normal
+spriteno = 200, 1
+start = 0,300
+tile = 1,0
+trans = sub
+velocity = -.1,0
+scalestart = 1,-2
+
+[SelectBG]
+type  = normal
+spriteno = 200, 1
+start = 0,330
+tile = 1,0
+trans = add
+velocity = 0.2,0
+
+[SelectBG]
+type  = normal
+spriteno = 302, 1
+start = 0,150999999999999
+tile = 1,0
+trans = sub
+layerno = 1
+scalestart = 1,-1
+
+
+[SelectBG Luz]
+type  = normal
+spriteno = 302, 1
+trans = add
+start = 0,-3099
+
+[SelectBG Trueno 1]
+type = anim
+actionno = 6
+start = 0,0999
+
+[SelectBG Trueno 2]
+type = anim
+actionno = 7
+start = 0,0999
+
+[SelectBG Trueno 3]
+type = anim
+actionno = 8
+start = 0,0999
+
+[SelectBG Montañas]
+type  = normal
+spriteno = 313, 0
+mask = 1
+start = 0,0999
+
+[SelectBG plataforma 1]
+type = Normal
+spriteno = 200, 2
+start = -199, 254
+mask = 1
+alpha = 250, 50
+trans = AddAlpha
+scalestart = 1.1, 1
+
+[SelectBG plataforma 2]
+type = Normal
+spriteno = 200, 2
+start = 199, 254
+scalestart = -1.1, 1
+mask = 1
+trans = AddAlpha
+alpha = 250, 50
+
+
+[SelectBG azul]
+type = normal
+spriteno = 311,3
+start = -135, 240
+trans = add
+scalestart = 6.2, 0.15
+layerno = 1
+[SelectBG rojo]
+type = normal
+spriteno = 311,4
+start = 135, 240
+trans = add
+scalestart = -6.1, 0.15
+layerno = 1
+
+[SelectBG Tabla]
+type = normal
+spriteno = 311, 0
+start = -177, 30
+mask = 1
+tile = 9
+scalestart = 0.625,0.25
+layerno = 1
+
+[SelectBG Tabla]
+type = normal
+spriteno = 311,1
+start = -162, 32
+mask = 1
+scalestart = 0.35,0.35
+layerno = 1
+[SelectBG Tabla]
+type = normal
+spriteno = 311,1
+start = 162, 32
+mask = 1
+scalestart = -0.35,0.35
+layerno = 1
+
+[SelectBG Tabla]
+type = normal
+spriteno = 311,2
+start = 2, 27
+mask = 1
+scalestart = 0.35,0.35
+layerno = 1
+
+[SelectBG select]
+type  = normal
+spriteno = 503, 1
+start = -200, 16
+scalestart = 0.3, 0.3
+trans = sub
+layerno = 1
+mask = 1
+
+[SelectBG select]
+type  = normal
+spriteno = 503,0
+start = -200, 15
+scalestart = 0.3, 0.3
+layerno = 1
+mask = 1
+
+[SelectBG VS]
+type = anim
+actionno = 108
+mask = 1
+start = 2, 244
+trans = add
+scalestart = .45,.5
+layerno = 1
+
+[Begin Action 108]
+900,0, 0,0, 2
+900,1, 0,0, 2
+900,2, 0,0, 2
+900,3, 0,0, 2
+900,4, 0,0, 2
+900,5, 0,0, 2
+900,6, 0,0, 2
+900,7, 0,0, 2
+900,8, 0,0, 2
+900,9, 0,0, 2
+900,10, 0,0, 2
+900,11, 0,0, 2
+900,12, 0,0, 2
+900,13, 0,0, 2
+900,14, 0,0, 2
+
+[SelectBG stages select]
+type = normal
+spriteno = 200,3
+start = 0, 254
+scalestart = 0.5,0.5
+
+;[SelectBG Transición]
+;type  = anim
+;actionno = 4
+;layerno = 1
+
+[VS Screen]
+time = 0
+fadein.time = 0
+fadeout.time = 0
+
+match.text = 
+match.offset = 
+match.font = 
+
+p1.spr = 88888,88888
+p1.offset =  
+p1.facing = 
+p1.scale = 
+p1.window = 
+p2.spr = 88888,88888
+p2.offset = 
+p2.facing = 
+p2.scale = 
+p2.window = 
+
+p1.name.offset = 
+p1.name.font = 
+p1.name.spacing = 
+p2.name.offset = 
+p2.name.font = 
+p2.name.spacing = 
+
+[VersusBGdef] 
+
+[VersusBG]
+type = D
+
+[Demo Mode]
+enabled = 1
+select.enabled = 0
+vsscreen.enabled = 0
+title.waittime = 2228
+fight.endtime = 1114
+fight.playbgm = 0
+fight.stopbgm = 0
+fight.bars.display = 1
+intro.waitcycles = 9
+debuginfo = 0
+
+[Continue Screen]
+enabled = 1
+pos = 200,160
+continue.text = "PLAYER 1				  PLAYER 2"
+continue.offset = 0,15
+continue.font = 7,0,-1,255,255,255
+
+yes.text = "PRESS START\nTO KONTINUE"
+yes.offset = -100,40
+yes.font = 6,0,0,90,90,90
+yes.SCALE = .8,.8
+yes.active.text = "PRESS START\nTO KONTINUE"
+yes.active.offset = -100,40
+yes.active.SCALE = .8,.8
+yes.active.font = 6,0,0,255,255,255
+
+no.text = "G A M E\nO V E R"
+no.offset = 100,40
+no.font = 6,0,0,90,90,90
+no.SCALE = .8,.8
+no.active.text = "G A M E\nO V E R"
+no.active.offset = 100,40
+no.active.SCALE = .8,.8
+no.active.font = 6,0,0,255,255,255
+
+[Game Over Screen]
+enabled = 1
+storyboard = gameover.def
+
+[Victory Screen]
+enabled = 0
+time = 
+fadein.time = 
+fadeout.time = 
+p1.offset = 
+p1.spr = 
+p1.facing = 
+p1.scale = 
+p1.window = 
+p1.name.offset = 
+p1.name.font = 
+winquote.text = 
+winquote.offset = 
+winquote.font = 
+winquote.window = 
+winquote.textwrap = 
+
+[VictoryBGdef] 
+
+[VictoryBG 1] 
+type  = D
+
+[Win Screen]
+enabled = 0
+wintext.text = "Congratulations!"
+wintext.font = 7,0,0
+wintext.offset = 200,160
+wintext.displaytime = -1
+wintext.layerno = 2
+fadein.time = 32
+pose.time = 300
+fadeout.time = 64
+
+[Default Ending]
+enabled = 0
+storyboard = 
+
+[End Credits]
+enabled = 1
+storyboard = kredits.def
+
+[Survival Results Screen]
+enabled = 0
+winstext.text = "Rounds survived: %i"
+winstext.font = 7,0,0
+winstext.offset = 200,160
+winstext.displaytime = -1
+winstext.layerno = 2
+fadein.time = 32
+show.time = 300
+fadeout.time = 64
+roundstowin = 5
+
+[Option Info]
+fadein.time = 30
+fadeout.time = 30
+title.offset = -200,0
+title.font = 8,0,0
+cursor.move.snd = 100,7
+cursor.done.snd = 100,3
+cancel.snd = 100,2
+
+[OptionBGdef] 
+
+[OptionBG fondo]
+type  = anim
+actionno = 1
+start = 0,-21
+
+
+[OptionBG Towers]
+type  = normal
+spriteno = 306,1
+mask = 1
+start = 0,254
+
+
+[OptionBG MKP trans]
+type  = normal
+spriteno = 302,1
+start = 0,244
+tile = 1,0
+trans = sub
+
+[OptionBG]
+type  = normal
+spriteno = 308,25
+mask = 1
+start = -130,70
+SCALESTART = .3,.3
+
+[OptionBG]
+type  = anim
+actionno = 3
+start = -135,53
+scalestart = 0.5,0.5
+
+;[OptionBG Transición]
+;type  = anim
+;actionno = 4
+;layerno = 1
+
+[Begin Action 0]
+300,0, 0,0, 4
+300,1, 0,0, 4
+300,2, 0,0, 4
+300,3, 0,0, 4
+300,4, 0,0, 4
+300,5, 0,0, 4
+300,6, 0,0, 4
+300,7, 0,0, 4
+300,8, 0,0, 4
+300,9, 0,0, 4
+300,10, 0,0, 4
+300,11, 0,0, 4
+300,12, 0,0, 4
+300,13, 0,0, 4
+300,14, 0,0, 4
+300,15, 0,0, 4
+300,16, 0,0, 4
+300,17, 0,0, 4
+300,18, 0,0, 4
+300,19, 0,0, 4
+300,20, 0,0, 4
+300,21, 0,0, 4
+300,22, 0,0, 4
+300,23, 0,0, 4
+300,24, 0,0, 4
+300,25, 0,0, 4
+300,26, 0,0, 4
+300,27, 0,0, 4
+300,28, 0,0, 4
+300,29, 0,0, 4
+300,30, 0,0, 4
+300,31, 0,0, 4
+300,32, 0,0, 4
+300,33, 0,0, 4
+300,34, 0,0, 4
+300,35, 0,0, 4
+300,36, 0,0, 4
+300,37, 0,0, 4
+300,38, 0,0, 4
+300,39, 0,0, 4
+300,40, 0,0, 4
+300,41, 0,0, 4
+300,42, 0,0, 4
+300,43, 0,0, 4
+300,44, 0,0, 4
+300,45, 0,0, 4
+300,46, 0,0, 4
+300,47, 0,0, 4
+300,48, 0,0, 4
+300,49, 0,0, 4
+300,50, 0,0, 4
+300,51, 0,0, 4
+300,52, 0,0, 4
+300,53, 0,0, 4
+300,54, 0,0, 4
+300,55, 0,0, 4
+300,56, 0,0, 4
+300,57, 0,0, 4
+300,58, 0,0, 4
+300,59, 0,0, 4
+300,60, 0,0, 4
+300,61, 0,0, 4
+300,62, 0,0, 4
+300,63, 0,0, 4
+300,64, 0,0, 4
+300,65, 0,0, 4
+300,66, 0,0, 4
+300,67, 0,0, 4
+300,68, 0,0, 4
+300,69, 0,0, 4
+300,70, 0,0, 4
+300,71, 0,0, 4
+300,72, 0,0, 4
+300,73, 0,0, 4
+300,74, 0,0, 4
+300,75, 0,0, 4
+300,76, 0,0, 4
+300,77, 0,0, 4
+300,78, 0,0, 4
+300,79, 0,0, 4
+300,80, 0,0, 4
+300,81, 0,0, 4
+300,82, 0,0, 4
+300,83, 0,0, 4
+300,84, 0,0, 4
+300,85, 0,0, 4
+300,86, 0,0, 4
+300,87, 0,0, 4
+300,88, 0,0, 4
+300,89, 0,0, 4
+300,90, 0,0, 4
+300,91, 0,0, 4
+300,92, 0,0, 4
+300,93, 0,0, 4
+300,94, 0,0, 4
+300,95, 0,0, 4
+300,96, 0,0, 4
+300,97, 0,0, 4
+300,98, 0,0, 4
+300,99, 0,0, 4
+300,100, 0,0, 4
+300,101, 0,0, 4
+300,102, 0,0, 4
+300,103, 0,0, 4
+300,104, 0,0, 4
+300,105, 0,0, 4
+300,106, 0,0, 4
+300,107, 0,0, 4
+300,108, 0,0, 4
+300,109, 0,0, 4
+300,110, 0,0, 4
+300,111, 0,0, 4
+300,112, 0,0, 4
+300,113, 0,0, 4
+300,114, 0,0, 4
+300,115, 0,0, 4
+300,116, 0,0, 4
+300,117, 0,0, 4
+300,118, 0,0, 4
+300,119, 0,0, 4
+300,120, 0,0, 4
+300,121, 0,0, 4
+300,122, 0,0, 4
+300,123, 0,0, 4
+300,124, 0,0, 4
+300,125, 0,0, 4
+300,126, 0,0, 4
+300,127, 0,0, 4
+300,128, 0,0, 4
+300,129, 0,0, 4
+300,130, 0,0, 4
+300,131, 0,0, 4
+300,132, 0,0, 4
+300,133, 0,0, 4
+300,134, 0,0, 4
+300,135, 0,0, 4
+300,136, 0,0, 4
+300,137, 0,0, 4
+300,138, 0,0, 4
+300,139, 0,0, 4
+300,140, 0,0, 4
+300,141, 0,0, 4
+300,142, 0,0, 4
+
+[Begin Action 320]
+300,200, 0,0, 170, , AS0D0, 0.1,0.1
+Interpolate Blend
+Interpolate Scale
+Interpolate Offset
+300,200, 250,103, 400, , AS206D0, 1,1
+Interpolate Blend
+Interpolate Scale
+Interpolate Offset
+300,200, 1236,540, 1, , , , 2,2
+300,201, 0,0, 170,H , AS0D0, 0.1,0.1
+Interpolate Blend
+Interpolate Scale
+Interpolate Offset
+300,201, 250,103, 400,H , AS206D0, 1,1
+Interpolate Blend
+Interpolate Scale
+Interpolate Offset
+300,201, 1236,540, 1,H , , , 2,2
+-1,0, 0,0, 200
+
+[Begin Action 321]
+300,201, 0,0, 170,H , AS0D0, 0.1,0.1
+Interpolate Blend
+Interpolate Scale
+Interpolate Offset
+300,201, 250,103,400,H , AS206D0, 1,1
+Interpolate Blend
+Interpolate Scale
+Interpolate Offset
+300,200, 1236,540, 1, , , , 2,2
+300,200, 0,0, 170, , AS0D0, 0.1,0.1
+Interpolate Blend
+Interpolate Scale
+Interpolate Offset
+300,200, 250,103, 400, , AS206D0, 1,1
+Interpolate Blend
+Interpolate Scale
+Interpolate Offset
+300,200, 1236,540, 1, , , , 2,2
+-1,0, 0,0, 200
+
+[Begin Action 322]
+-1,0, 0,0, 200
+loopstar
+300,200, 0,0, 170, , AS0D0, 0.1,0.1
+Interpolate Blend
+Interpolate Scale
+Interpolate Offset
+300,200, 250,103, 400, , AS206D0, 1,1
+Interpolate Blend
+Interpolate Scale
+Interpolate Offset
+300,200, 1236,540, 1, , , , 2,2
+300,201, 0,0, 170,H , AS0D0, 0.1,0.1
+Interpolate Blend
+Interpolate Scale
+Interpolate Offset
+300,201, 250,103, 400,H , AS206D0, 1,1
+Interpolate Blend
+Interpolate Scale
+Interpolate Offset
+300,201, 1236,540, 1,H , , , 2,2
+
+[Begin Action 323]
+-1,0, 0,0, 200
+loopstar
+300,201, 0,0, 170,H , AS0D0, 0.1,0.1
+Interpolate Blend
+Interpolate Scale
+Interpolate Offset
+300,201, 250,103,400,H , AS206D0, 1,1
+Interpolate Blend
+Interpolate Scale
+Interpolate Offset
+300,200, 1236,540, 1, , , , 2,2
+300,200, 0,0, 170, , AS0D0, 0.1,0.1
+Interpolate Blend
+Interpolate Scale
+Interpolate Offset
+300,200, 250,103, 400, , AS206D0, 1,1
+Interpolate Blend
+Interpolate Scale
+Interpolate Offset
+300,200, 1236,540, 1, , , , 2,2
+
+[Begin Action 1]
+301,5, 0,0, 3
+301,6, 0,0, 3
+301,7, 0,0, 3
+301,8, 0,0, 3
+301,9, 0,0, 3
+301,10, 0,0, 3
+301,11, 0,0, 3
+301,12, 0,0, 3
+301,13, 0,0, 3
+301,14, 0,0, 3
+301,15, 0,0, 3
+301,16, 0,0, 3
+301,17, 0,0, 3
+301,18, 0,0, 3
+301,19, 0,0, 3
+301,20, 0,0, 3
+301,21, 0,0, 3
+301,22, 0,0, 3
+301,23, 0,0, 3
+301,24, 0,0, 3
+301,25, 0,0, 3
+301,26, 0,0, 3
+301,27, 0,0, 3
+301,28, 0,0, 3
+301,29, 0,0, 3
+301,30, 0,0, 3
+301,31, 0,0, 3
+301,32, 0,0, 3
+301,33, 0,0, 3
+301,34, 0,0, 3
+301,35, 0,0, 3
+301,36, 0,0, 3
+301,37, 0,0, 3
+301,38, 0,0, 3
+301,39, 0,0, 3
+301,40, 0,0, 3
+301,41, 0,0, 3
+301,42, 0,0, 3
+301,43, 0,0, 3
+301,44, 0,0, 3
+301,45, 0,0, 3
+301,46, 0,0, 3
+301,47, 0,0, 3
+301,48, 0,0, 3
+301,49, 0,0, 3
+301,50, 0,0, 3
+301,51, 0,0, 3
+301,52, 0,0, 3
+301,53, 0,0, 3
+301,54, 0,0, 3
+301,55, 0,0, 3
+301,56, 0,0, 3
+301,57, 0,0, 3
+301,58, 0,0, 3
+301,59, 0,0, 3
+301,60, 0,0, 3
+301,61, 0,0, 3
+301,62, 0,0, 3
+301,63, 0,0, 3
+301,64, 0,0, 3
+301,65, 0,0, 3
+301,66, 0,0, 3
+301,67, 0,0, 3
+301,68, 0,0, 3
+301,69, 0,0, 3
+301,70, 0,0, 3
+301,71, 0,0, 3
+301,72, 0,0, 3
+301,73, 0,0, 3
+301,74, 0,0, 3
+301,75, 0,0, 3
+301,76, 0,0, 3
+301,77, 0,0, 3
+
+[Begin Action 2]
+304,0, 0,0, 3, , A
+304,1, 0,0, 3, , A
+304,2, 0,0, 3, , A
+304,3, 0,0, 3, , A
+304,4, 0,0, 3, , A
+304,5, 0,0, 3, , A
+304,6, 0,0, 3, , A
+304,7, 0,0, 3, , A
+304,8, 0,0, 3, , A
+304,9, 0,0, 3, , A
+304,10, 0,0, 3, , A
+304,11, 0,0, 3, , A
+304,12, 0,0, 3, , A
+304,13, 0,0, 3, , A
+304,14, 0,0, 3, , A
+304,15, 0,0, 3, , A
+304,16, 0,0, 3, , A
+304,17, 0,0, 3, , A
+304,18, 0,0, 3, , A
+304,19, 0,0, 3, , A
+304,20, 0,0, 3, , A
+304,21, 0,0, 3, , A
+304,22, 0,0, 3, , A
+304,23, 0,0, 3, , A
+304,24, 0,0, 3, , A
+
+[Begin Action 3]
+308,0, 0,0, 3, , A
+308,1, 0,0, 3, , A
+308,2, 0,0, 3, , A
+308,3, 0,0, 3, , A
+308,4, 0,0, 3, , A
+308,5, 0,0, 3, , A
+308,6, 0,0, 3, , A
+308,7, 0,0, 3, , A
+308,8, 0,0, 3, , A
+308,9, 0,0, 3, , A
+308,10, 0,0, 3, , A
+308,11, 0,0, 3, , A
+308,12, 0,0, 3, , A
+308,13, 0,0, 3, , A
+308,14, 0,0, 3, , A
+308,15, 0,0, 3, , A
+308,16, 0,0, 3, , A
+308,17, 0,0, 3, , A
+308,18, 0,0, 3, , A
+308,19, 0,0, 3, , A
+308,20, 0,0, 3, , A
+308,21, 0,0, 3, , A
+308,22, 0,0, 3, , A
+308,23, 0,0, 3, , A
+308,24, 0,0, 3, , A
+
+[Begin Action 4]
+314,0, 0,0, 20
+314,1, 0,0, 2
+314,2, 0,0, 2
+314,3, 0,0, 2
+314,4, 0,0, 2
+314,5, 0,0, 2
+314,6, 0,0, 2
+314,7, 0,0, 2
+314,8, 0,0, 2
+314,9, 0,0, 2
+314,10, 0,0, 2
+314,11, 0,0, 2
+314,12, 0,0, 2
+314,13, 0,0, 2
+314,14, 0,0, 2
+314,15, 0,0, 2
+314,16, 0,0, 2
+314,17, 0,0, 2
+314,18, 0,0, 2
+314,19, 0,0, 2
+314,20, 0,0, 2
+314,21, 0,0, 2
+314,22, 0,0, 2
+314,23, 0,0, 2
+314,24, 0,0, 2
+314,25, 0,0, 2
+314,26, 0,0, 2
+314,27, 0,0, 2
+314,28, 0,0, 2
+314,29, 0,0, 2
+314,30, 0,0, 2
+-1,0, 0,0, -1
+
+[Begin Action 5]
+315,0, 0,0, 3
+315,1, 0,0, 3
+315,2, 0,0, 3
+315,3, 0,0, 3
+315,4, 0,0, 3
+315,5, 0,0, 3
+315,6, 0,0, 3
+315,7, 0,0, 3
+315,8, 0,0, 3
+315,9, 0,0, 3
+315,10, 0,0, 3
+315,11, 0,0, 3
+315,12, 0,0, 3
+315,13, 0,0, 3
+315,14, 0,0, 3
+315,15, 0,0, 3
+315,16, 0,0, 3
+315,17, 0,0, 3
+315,18, 0,0, 3
+315,19, 0,0, 3
+315,20, 0,0, 3
+315,21, 0,0, 3
+315,22, 0,0, 3
+315,23, 0,0, 3
+315,24, 0,0, 3
+315,25, 0,0, 3
+315,26, 0,0, 3
+315,27, 0,0, 3
+315,28, 0,0, 3
+315,29, 0,0, 3
+315,30, 0,0, 3
+315,31, 0,0, 3
+315,32, 0,0, 3
+315,33, 0,0, 3
+315,34, 0,0, 3
+315,35, 0,0, 3
+315,36, 0,0, 3
+315,37, 0,0, 3
+315,38, 0,0, 3
+315,39, 0,0, 3
+315,40, 0,0, 3
+315,41, 0,0, 3
+315,42, 0,0, 3
+315,43, 0,0, 3
+315,44, 0,0, 3
+315,45, 0,0, 3
+315,46, 0,0, 3
+315,47, 0,0, 3
+315,48, 0,0, 3
+315,49, 0,0, 3
+315,50, 0,0, 3
+315,51, 0,0, 3
+315,52, 0,0, 3
+315,53, 0,0, 3
+315,54, 0,0, 3
+315,55, 0,0, 3
+315,56, 0,0, 3
+315,57, 0,0, 3
+315,58, 0,0, 3
+315,59, 0,0, 3
+315,60, 0,0, 3
+315,61, 0,0, 3
+315,62, 0,0, 3
+315,63, 0,0, 3
+315,64, 0,0, 3
+315,65, 0,0, 3
+315,66, 0,0, 3
+315,67, 0,0, 3
+315,68, 0,0, 3
+315,69, 0,0, 3
+315,70, 0,0, 3
+315,71, 0,0, 3
+315,72, 0,0, 3
+315,73, 0,0, 3
+315,74, 0,0, 3
+315,75, 0,0, 3
+315,76, 0,0, 3
+315,77, 0,0, 3
+315,78, 0,0, 3
+315,79, 0,0, 3
+315,80, 0,0, 3
+315,81, 0,0, 3
+315,82, 0,0, 3
+315,83, 0,0, 3
+315,84, 0,0, 3
+315,85, 0,0, 3
+315,86, 0,0, 3
+315,87, 0,0, 3
+315,88, 0,0, 3
+315,89, 0,0, 3
+315,90, 0,0, 3
+315,91, 0,0, 3
+315,92, 0,0, 3
+315,93, 0,0, 3
+315,94, 0,0, 3
+315,95, 0,0, 3
+315,96, 0,0, 3
+315,97, 0,0, 3
+315,98, 0,0, 3
+315,99, 0,0, 3
+315,100, 0,0, 3
+315,101, 0,0, 3
+315,102, 0,0, 3
+315,103, 0,0, 3
+315,104, 0,0, 3
+315,105, 0,0, 3
+315,106, 0,0, 3
+315,107, 0,0, 3
+315,108, 0,0, 3
+315,109, 0,0, 3
+315,110, 0,0, 3
+315,111, 0,0, 3
+315,112, 0,0, 3
+315,113, 0,0, 3
+315,114, 0,0, 3
+315,115, 0,0, 3
+315,116, 0,0, 3
+315,117, 0,0, 3
+315,118, 0,0, 3
+315,119, 0,0, 3
+315,120, 0,0, 3
+315,121, 0,0, 3
+315,122, 0,0, 3
+315,123, 0,0, 3
+315,124, 0,0, 3
+315,125, 0,0, 3
+315,126, 0,0, 3
+315,127, 0,0, 3
+315,128, 0,0, 3
+315,129, 0,0, 3
+315,130, 0,0, 3
+315,131, 0,0, 3
+315,132, 0,0, 3
+315,133, 0,0, 3
+315,134, 0,0, 3
+315,135, 0,0, 3
+315,136, 0,0, 3
+315,137, 0,0, 3
+315,138, 0,0, 3
+315,139, 0,0, 3
+315,140, 0,0, 3
+315,141, 0,0, 3
+315,142, 0,0, 3
+315,143, 0,0, 3
+315,144, 0,0, 3
+315,145, 0,0, 3
+315,146, 0,0, 3
+315,147, 0,0, 3
+315,148, 0,0, 3
+315,149, 0,0, 3
+315,150, 0,0, 3
+315,151, 0,0, 3
+315,152, 0,0, 3
+315,153, 0,0, 3
+315,154, 0,0, 3
+315,155, 0,0, 3
+315,156, 0,0, 3
+315,157, 0,0, 3
+315,158, 0,0, 3
+315,159, 0,0, 3
+315,160, 0,0, 3
+315,161, 0,0, 3
+315,162, 0,0, 3
+315,163, 0,0, 3
+315,164, 0,0, 3
+315,165, 0,0, 3
+315,166, 0,0, 3
+315,167, 0,0, 3
+315,168, 0,0, 3
+315,169, 0,0, 3
+315,170, 0,0, 3
+315,171, 0,0, 3
+315,172, 0,0, 3
+315,173, 0,0, 3
+315,174, 0,0, 3
+315,175, 0,0, 3
+315,176, 0,0, 3
+315,177, 0,0, 3
+315,178, 0,0, 3
+315,179, 0,0, 3
+315,180, 0,0, 3
+315,181, 0,0, 3
+315,182, 0,0, 3
+315,183, 0,0, 3
+315,184, 0,0, 3
+315,185, 0,0, 3
+315,186, 0,0, 3
+315,187, 0,0, 3
+315,188, 0,0, 3
+315,189, 0,0, 3
+315,190, 0,0, 3
+315,191, 0,0, 3
+315,192, 0,0, 3
+315,193, 0,0, 3
+315,194, 0,0, 3
+315,195, 0,0, 3
+315,196, 0,0, 3
+315,197, 0,0, 3
+315,198, 0,0, 3
+315,199, 0,0, 3
+315,200, 0,0, 3
+315,201, 0,0, 3
+315,202, 0,0, 3
+315,203, 0,0, 3
+315,204, 0,0, 3
+315,205, 0,0, 3
+315,206, 0,0, 3
+315,207, 0,0, 3
+315,208, 0,0, 3
+315,209, 0,0, 3
+315,210, 0,0, 3
+315,211, 0,0, 3
+315,212, 0,0, 3
+315,213, 0,0, 3
+315,214, 0,0, 3
+315,215, 0,0, 3
+315,216, 0,0, 3
+315,217, 0,0, 3
+315,218, 0,0, 3
+315,219, 0,0, 3
+315,220, 0,0, 3
+315,221, 0,0, 3
+315,222, 0,0, 3
+315,223, 0,0, 3
+315,224, 0,0, 3
+315,225, 0,0, 3
+315,226, 0,0, 3
+315,227, 0,0, 3
+315,228, 0,0, 3
+315,229, 0,0, 3
+315,230, 0,0, 3
+315,231, 0,0, 3
+315,232, 0,0, 3
+315,233, 0,0, 3
+315,234, 0,0, 3
+315,235, 0,0, 3
+315,236, 0,0, 3
+315,237, 0,0, 3
+315,238, 0,0, 3
+315,239, 0,0, 3
+315,240, 0,0, 3
+
+[Begin Action 6]
+500,0, 0,0, 40, , AS0D256
+500,7, 0,0, 2, , A
+500,6, 0,0, 2, , A
+500,5, 0,0, 2, , A
+500,4, 0,0, 2, , A
+500,3, 0,0, 2, , A
+500,2, 0,0, 2, , A
+500,1, 0,0, 2, , A
+500,0, 0,0, 2, , A
+500,0, 0,0, 2, , AS200D256
+500,0, 0,0, 2, , AS220D256
+500,0, 0,0, 2, , AS240D256
+500,0, 0,0, 2, , AS120D256
+500,0, 0,0, 2, , AS240D256
+500,0, 0,0, 2, , AS120D256
+500,0, 0,0, 2, , AS240D256
+500,0, 0,0, 2, , AS120D256
+500,0, 0,0, 2, , AS240D256
+500,0, 0,0, 2, , AS120D256
+500,0, 0,0, 2, , AS240D256
+500,0, 0,0, 2, , AS120D256
+500,0, 0,0, 2, , AS240D256
+500,0, 0,0, 2, , AS120D256
+500,0, 0,0, 2, , AS240D256
+500,0, 0,0, 2, , AS120D256
+500,0, 0,0, 2, , AS240D256
+500,0, 0,0, 2, , AS120D256
+500,0, 0,0, 2, , AS240D256
+500,0, 0,0, 3, , AS180D256
+500,0, 0,0, 3, , AS170D256
+500,0, 0,0, 3, , AS160D256
+500,0, 0,0, 3, , AS150D256
+500,0, 0,0, 3, , AS140D256
+500,0, 0,0, 3, , AS130D256
+500,0, 0,0, 3, , AS120D256
+500,0, 0,0, 3, , AS110D256
+500,0, 0,0, 3, , AS100D256
+500,0, 0,0, 3, , AS90D256
+500,0, 0,0, 3, , AS80D256
+500,0, 0,0, 3, , AS60D256
+500,0, 0,0, 3, , AS50D256
+500,0, 0,0, 3, , AS40D256
+500,0, 0,0, 3, , AS30D256
+500,0, 0,0, 3, , AS20D256
+339,0, 0,0, 200, , AS0D256
+500,0, 0,0, 40, H, AS0D256
+500,7, 0,0, 2, H, A
+500,6, 0,0, 2, H, A
+500,5, 0,0, 2, H, A
+500,4, 0,0, 2, H, A
+500,3, 0,0, 2, H, A
+500,2, 0,0, 2, H, A
+500,1, 0,0, 2, H, A
+500,0, 0,0, 2, H, A
+500,0, 0,0, 2, H, AS200D256
+500,0, 0,0, 2, H, AS220D256
+500,0, 0,0, 2, H, AS240D256
+500,0, 0,0, 2, H, AS120D256
+500,0, 0,0, 2, H, AS240D256
+500,0, 0,0, 2, H, AS120D256
+500,0, 0,0, 2, H, AS240D256
+500,0, 0,0, 2, H, AS120D256
+500,0, 0,0, 2, H, AS240D256
+500,0, 0,0, 2, H, AS120D256
+500,0, 0,0, 2, H, AS240D256
+500,0, 0,0, 2, H, AS120D256
+500,0, 0,0, 2, H, AS240D256
+500,0, 0,0, 2, H, AS120D256
+500,0, 0,0, 2, H, AS240D256
+500,0, 0,0, 2, H, AS120D256
+500,0, 0,0, 2, H, AS240D256
+500,0, 0,0, 2, H, AS120D256
+500,0, 0,0, 2, H, AS240D256
+500,0, 0,0, 3, H, AS180D256
+500,0, 0,0, 3, H, AS170D256
+500,0, 0,0, 3, H, AS160D256
+500,0, 0,0, 3, H, AS150D256
+500,0, 0,0, 3, H, AS140D256
+500,0, 0,0, 3, H, AS130D256
+500,0, 0,0, 3, H, AS120D256
+500,0, 0,0, 3, H, AS110D256
+500,0, 0,0, 3, H, AS100D256
+500,0, 0,0, 3, H, AS90D256
+500,0, 0,0, 3, H, AS80D256
+500,0, 0,0, 3, H, AS60D256
+500,0, 0,0, 3, H, AS50D256
+500,0, 0,0, 3, H, AS40D256
+500,0, 0,0, 3, H, AS30D256
+500,0, 0,0, 3, H, AS20D256
+500,0, 0,0, 200, , AS0D256
+
+[Begin Action 7]
+501,0, 0,0, 80, , AS0D256
+501,6, 0,0, 2, , A
+501,5, 0,0, 2, , A
+501,4, 0,0, 2, , A
+501,3, 0,0, 2, , A
+501,2, 0,0, 2, , A
+501,1, 0,0, 2, , A
+501,0, 0,0, 2, , A
+501,0, 0,0, 2, , A
+501,0, 0,0, 2, , AS200D256
+501,0, 0,0, 2, , AS220D256
+501,0, 0,0, 2, , AS240D256
+501,0, 0,0, 2, , AS120D256
+501,0, 0,0, 2, , AS240D256
+501,0, 0,0, 2, , AS120D256
+501,0, 0,0, 2, , AS240D256
+501,0, 0,0, 2, , AS120D256
+501,0, 0,0, 2, , AS240D256
+501,0, 0,0, 2, , AS120D256
+501,0, 0,0, 2, , AS240D256
+501,0, 0,0, 2, , AS120D256
+501,0, 0,0, 2, , AS240D256
+501,0, 0,0, 2, , AS120D256
+501,0, 0,0, 2, , AS240D256
+501,0, 0,0, 2, , AS120D256
+501,0, 0,0, 2, , AS240D256
+501,0, 0,0, 2, , AS120D256
+501,0, 0,0, 2, , AS240D256
+501,0, 0,0, 3, , AS180D256
+501,0, 0,0, 3, , AS170D256
+501,0, 0,0, 3, , AS160D256
+501,0, 0,0, 3, , AS150D256
+501,0, 0,0, 3, , AS140D256
+501,0, 0,0, 3, , AS130D256
+501,0, 0,0, 3, , AS120D256
+501,0, 0,0, 3, , AS110D256
+501,0, 0,0, 3, , AS100D256
+501,0, 0,0, 3, , AS90D256
+501,0, 0,0, 3, , AS80D256
+501,0, 0,0, 3, , AS60D256
+501,0, 0,0, 3, , AS50D256
+501,0, 0,0, 3, , AS40D256
+501,0, 0,0, 3, , AS30D256
+501,0, 0,0, 3, , AS20D256
+501,0, 0,0, 200, , AS0D256
+501,0, 0,0, 80, H, AS0D256
+501,6, 0,0, 2, H, A
+501,5, 0,0, 2, H, A
+501,4, 0,0, 2, H, A
+501,3, 0,0, 2, H, A
+501,2, 0,0, 2, H, A
+501,1, 0,0, 2, H, A
+501,0, 0,0, 2, H, A
+501,0, 0,0, 2, H, A
+501,0, 0,0, 2, H, AS200D256
+501,0, 0,0, 2, H, AS220D256
+501,0, 0,0, 2, H, AS240D256
+501,0, 0,0, 2, H, AS120D256
+501,0, 0,0, 2, H, AS240D256
+501,0, 0,0, 2, H, AS120D256
+501,0, 0,0, 2, H, AS240D256
+501,0, 0,0, 2, H, AS120D256
+501,0, 0,0, 2, H, AS240D256
+501,0, 0,0, 2, H, AS120D256
+501,0, 0,0, 2, H, AS240D256
+501,0, 0,0, 2, H, AS120D256
+501,0, 0,0, 2, H, AS240D256
+501,0, 0,0, 2, H, AS120D256
+501,0, 0,0, 2, H, AS240D256
+501,0, 0,0, 2, H, AS120D256
+501,0, 0,0, 2, H, AS240D256
+501,0, 0,0, 2, H, AS120D256
+501,0, 0,0, 2, H, AS240D256
+501,0, 0,0, 3, H, AS180D256
+501,0, 0,0, 3, H, AS170D256
+501,0, 0,0, 3, H, AS160D256
+501,0, 0,0, 3, H, AS150D256
+501,0, 0,0, 3, H, AS140D256
+501,0, 0,0, 3, H, AS130D256
+501,0, 0,0, 3, H, AS120D256
+501,0, 0,0, 3, H, AS110D256
+501,0, 0,0, 3, H, AS100D256
+501,0, 0,0, 3, H, AS90D256
+501,0, 0,0, 3, H, AS80D256
+501,0, 0,0, 3, H, AS60D256
+501,0, 0,0, 3, H, AS50D256
+501,0, 0,0, 3, H, AS40D256
+501,0, 0,0, 3, H, AS30D256
+501,0, 0,0, 3, H, AS20D256
+501,0, 0,0, 200, , AS0D256
+
+[Begin Action 8]
+502,0, 0,0, 60, , AS0D256
+502,8, 0,0, 2, , A
+502,7, 0,0, 2, , A
+502,6, 0,0, 2, , A
+502,5, 0,0, 2, , A
+502,4, 0,0, 2, , A
+502,3, 0,0, 2, , A
+502,2, 0,0, 2, , A
+502,1, 0,0, 2, , A
+502,0, 0,0, 2, , AS200D256
+502,0, 0,0, 2, , AS220D256
+502,0, 0,0, 2, , AS240D256
+502,0, 0,0, 2, , AS120D256
+502,0, 0,0, 2, , AS240D256
+502,0, 0,0, 2, , AS120D256
+502,0, 0,0, 2, , AS240D256
+502,0, 0,0, 2, , AS120D256
+502,0, 0,0, 2, , AS240D256
+502,0, 0,0, 2, , AS120D256
+502,0, 0,0, 2, , AS240D256
+502,0, 0,0, 2, , AS120D256
+502,0, 0,0, 2, , AS240D256
+502,0, 0,0, 2, , AS120D256
+502,0, 0,0, 2, , AS240D256
+502,0, 0,0, 2, , AS120D256
+502,0, 0,0, 2, , AS240D256
+502,0, 0,0, 2, , AS120D256
+502,0, 0,0, 2, , AS240D256
+502,0, 0,0, 3, , AS180D256
+502,0, 0,0, 3, , AS170D256
+502,0, 0,0, 3, , AS160D256
+502,0, 0,0, 3, , AS150D256
+502,0, 0,0, 3, , AS140D256
+502,0, 0,0, 3, , AS130D256
+502,0, 0,0, 3, , AS120D256
+502,0, 0,0, 3, , AS110D256
+502,0, 0,0, 3, , AS100D256
+502,0, 0,0, 3, , AS90D256
+502,0, 0,0, 3, , AS80D256
+502,0, 0,0, 3, , AS60D256
+502,0, 0,0, 3, , AS50D256
+502,0, 0,0, 3, , AS40D256
+502,0, 0,0, 3, , AS30D256
+502,0, 0,0, 3, , AS20D256
+502,0, 0,0, 200, , AS0D256
+502,0, 0,0, 40, H, AS0D256
+502,8, 0,0, 2, H, A
+502,7, 0,0, 2, H, A
+502,6, 0,0, 2, H, A
+502,5, 0,0, 2, H, A
+502,4, 0,0, 2, H, A
+502,3, 0,0, 2, H, A
+502,2, 0,0, 2, H, A
+502,1, 0,0, 2, H, A
+502,0, 0,0, 2, H, AS200D256
+502,0, 0,0, 2, H, AS220D256
+502,0, 0,0, 2, H, AS240D256
+502,0, 0,0, 2, H, AS120D256
+502,0, 0,0, 2, H, AS240D256
+502,0, 0,0, 2, H, AS120D256
+502,0, 0,0, 2, H, AS240D256
+502,0, 0,0, 2, H, AS120D256
+502,0, 0,0, 2, H, AS240D256
+502,0, 0,0, 2, H, AS120D256
+502,0, 0,0, 2, H, AS240D256
+502,0, 0,0, 2, H, AS120D256
+502,0, 0,0, 2, H, AS240D256
+502,0, 0,0, 2, H, AS120D256
+502,0, 0,0, 2, H, AS240D256
+502,0, 0,0, 2, H, AS120D256
+502,0, 0,0, 2, H, AS240D256
+502,0, 0,0, 2, H, AS120D256
+502,0, 0,0, 2, H, AS240D256
+502,0, 0,0, 3, H, AS180D256
+502,0, 0,0, 3, H, AS170D256
+502,0, 0,0, 3, H, AS160D256
+502,0, 0,0, 3, H, AS150D256
+502,0, 0,0, 3, H, AS140D256
+502,0, 0,0, 3, H, AS130D256
+502,0, 0,0, 3, H, AS120D256
+502,0, 0,0, 3, H, AS110D256
+502,0, 0,0, 3, H, AS100D256
+502,0, 0,0, 3, H, AS90D256
+502,0, 0,0, 3, H, AS80D256
+502,0, 0,0, 3, H, AS60D256
+502,0, 0,0, 3, H, AS50D256
+502,0, 0,0, 3, H, AS40D256
+502,0, 0,0, 3, H, AS30D256
+502,0, 0,0, 3, H, AS20D256
+502,0, 0,0, 200, , AS0D256
+
+
+[Begin Action 307]
+307,2, 0,0, 200, , A
+Interpolate Blend
+Interpolate Scale
+Interpolate Angle
+307,2, 0,0, 200, , AS100D256, 0.7,0.7, 3
+Interpolate Blend
+Interpolate Scale
+Interpolate Angle
+307,2, 0,0, 1, , A
+
+[Begin Action 308]
+307,2, 0,0, 400, , A
+Interpolate Blend
+Interpolate Scale
+Interpolate Angle
+307,2, 0,0, 400, , AS100D256, 0.7,0.7, 3
+Interpolate Blend
+Interpolate Scale
+Interpolate Angle
+307,2, 0,0, 1, , A

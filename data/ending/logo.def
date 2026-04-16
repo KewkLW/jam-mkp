@@ -1,0 +1,51 @@
+
+[Info]
+localcoord = 400,254
+
+[SceneDef]
+spr = ../../data/ending/intro.sff
+
+font1 = ../../font/MK3small.def
+font2 = ../../font/options.def
+
+startscene = 0
+
+[Scene 0]
+
+fadein.time = 60
+fadeout.time = 60
+
+end.time = 600
+
+layerall.pos = 200,18
+
+layer1.font = 2,0,0
+layer1.text = " Mortal Kombat Project: \n Season 2 \n  \n 2003 - MKP Team, \n 2013 - borg117 & MKP Update Team \n  \n Midway, Mortal Kombat, \n the dragon logo, all \n character and location \n names are trademarks of \n the Netherrealm Studios, \n part of \n Warner Bros. Entertainment, Inc. \n \n powered by M.U.G.E.N \n version 1.1.0 Beta 1 P1 \n (c) Elecbyte 1999-2013 "
+
+[Scene 1]
+
+bgm = ../../sound/bell.ogg
+bgm.loop = 0
+
+fadein.time = 30
+fadeout.time = 120
+
+bg.name = Scene1bg
+
+end.time = 900
+
+layerall.pos = 0,30
+
+layer1.font = 1,0,0
+layer1.text = " you have been chosen \n to represent earth in \n mortal kombat. \n be warned: \n although your souls are \n protected against shao \n kahn's evil, your \n lives are not. \n i cannot interfere \n as a god any longer \n as your earth is being \n merged onto the outworld. \n          \n            \nthese are the words of raiden"
+layer1.textdelay = 0
+layer1.offset = 256,0
+layer1.starttime = 0
+
+[Scene1bgDef]
+
+[Scene1bg raiden]
+type = n
+spriteno = 2,0
+scalestart = 1,1
+

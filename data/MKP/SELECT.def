@@ -1,0 +1,20 @@
+[Characters]
+
+Scorpion, order = 1
+Subzero, order = 1
+Liu_Kang, order = 1
+Raiden, order = 1
+Sonya, order = 1
+Kano, order = 1
+
+
+[EXTRASTAGES]
+
+stages\MK1\The_Pit.def
+stages\MK1\Throne_Room.def
+stages\MK2\Living_Forest.def
+
+
+[Options]
+arcade.maxmatches = 6,1,1,1,0,0,0,0,0,0
+team.maxmatches = 4,1,1,1,0,0,0,0,0,0

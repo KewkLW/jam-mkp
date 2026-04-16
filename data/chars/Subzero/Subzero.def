@@ -1,0 +1,69 @@
+; original sub-zero by MKP Team
+; MK3 arcade sprites ripped by Fly
+; MK3 sound rips by Le@N
+; new sound effect rips by ThaRealest
+; ice explosion effect by Bleed aka gabe678
+; compiled & updated by borg117
+
+;-------------------------------------------
+[Info]
+;-------------------------------------------
+
+name         = "subzero"
+displayname  = "Sub-Zero"
+versiondate  = 
+mugenversion = 1.0
+pal.defaults = 1,2
+localcoord = 400,254
+;-------------------------------------------
+
+[Files]
+cmd      = 1.cmd
+cns      = 1.cns
+st       = 1.cns
+st2      = sp.st
+st3      = ../../data/MKP/bmoves.st
+st4      = ../../data/MKP/Pit.st
+st5      = ../../data/MKP/Fatality.st
+st6      = Finishers.st
+st7      = kombos.st
+st8      = brutality.st
+stcommon = common1.cns
+sprite   = 1.sff
+anim     = subzero.air
+sound    = 1.snd
+pal1     = subzero_default.act
+pal2     = subzero_alter.act
+pal3     = subzero_gray.act
+pal4     = subzero_lightblue.act
+pal5     = subzero_darkblue.act
+pal6     = subzero_black.act
+pal7     = subzero_linkuei1.act
+pal8     = subzero_linkuei2.act
+pal9     = subzero_white.act
+pal10    = subzero_green.act
+pal11    = subzero_purple.act
+pal12    = subzero_red.act
+
+[Palette Keymap]
+a = 1
+b = 6
+c = 2
+x = 4
+y = 3
+z = 5
+a2 = 7
+b2 = 12
+c2 = 8
+x2 = 10
+y2 = 9
+z2 = 11
+
+;-------------------------------------------
+[Arcade]
+;-------------------------------------------
+
+intro.storyboard  = intro.def
+ending.storyboard = ../../data/ending/subzero_end.def
+
+;-------------------------------------------

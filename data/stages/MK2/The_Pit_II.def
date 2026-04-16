@@ -1,0 +1,136 @@
+﻿; Арена: The Pit 2
+; Автор: Emsi-D
+; Рип спрайтов: Fly
+
+[Info]
+Name = "p1t-2"
+Displayname = "The Pit II"
+Mugenversion = 1.1
+
+[Camera]
+boundleft = -548
+boundright = 544
+boundhigh = 0
+boundlow = 1600
+tension = 90
+verticalfollow = 1
+overdrawhigh = 20
+overdrawlow = 20
+
+[PlayerInfo]
+p1startx = -98
+p1starty = N/A
+p1facing = 1
+p2startx = 94
+p2starty = N/A
+p2facing = -1
+leftbound = -1600
+rightbound = 1600
+
+[Bound]
+screenleft = 47
+screenright = 47
+
+[StageInfo]
+zoffset = 222
+autoturn = 1
+resetbg = 1
+localcoord = 400,254
+
+[Shadow]
+yscale = 0
+
+[Music]
+bgmusic = sound/MK2/mk2_wasteland.ogg
+bgmloopstart = 760000
+bgmloopend = -1
+
+[BGdef]
+spr = The_Pit_II.sff
+bgclearcolor = 0,16,49
+
+
+[BG Луна]
+type = normal
+spriteno = 0,1
+delta = 0,0
+start = 33,27
+mask = 1
+
+[BG Облака - слой 1]
+type = normal
+spriteno = 0,5
+delta = 0,0
+start = -2,83
+mask = 1
+tile = 1,0
+velocity = -0.12,0
+
+[BG Облака - слой 2]
+type = p;normal
+spriteno = 0,6
+delta = 0,0
+width = 800,1100
+start = -1,89
+mask = 1
+tile = 1,0
+velocity = -0.2,0
+
+[BG Облака - слой 3]
+type = normal
+spriteno = 0,7
+delta = .045,0
+start = -1,155
+mask = 1
+tile = 1,0
+velocity = -0.4,0
+
+[BG Горы и мост на бэкграунде]
+type = normal
+spriteno = 0,9
+delta = .108,0;0.75
+start = -2,19
+mask = 1
+
+[BG Облака - слой 4]
+type = normal
+spriteno = 0,8
+delta = .232,0
+start = -2,179
+mask = 1
+tile = 1,0
+velocity = -0.7,0
+
+[BG Мост на переднем плане - слой 1]
+type = normal
+spriteno = 0,10;3
+delta = 0.94,1
+start = -1,175
+mask = 1
+
+[BG Мост на переднем плане - слой 1.5]
+type = parallax
+spriteno = 0,11;3
+delta = 0.95,1
+width = 1520,1740
+start = -1,213
+tile = 1,0
+mask = 1
+
+[BG Мост на переднем плане - слой 2]
+type = normal
+spriteno = 0,2
+layerno = 1
+delta = 1.12,1
+start = -5,220
+mask = 1
+tile = 1
+
+[BG Колонны]
+type = normal
+spriteno = 0,4
+layerno = 1
+delta = 1.12,1
+start = -5,287
+mask = 1
+;tile = 1

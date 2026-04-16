@@ -1,0 +1,22 @@
+; ermaccer mugenhook - select screen announcer
+; add sfx to system.snd
+;
+; format:
+; operation mode 1 :
+;  a - char id
+;  b - sound group id
+;  c - sound element id
+;  d - sound group p2 id
+;  e - sound element p2 id
+; ---------------------
+; operation mode 0 :
+;  a - row id
+;  b - column id
+;  c - sound group id
+;  d - sound element id
+;  e - sound group p2 id
+;  f - sound element p2 id
+;
+; defaults to 0,0 sound
+; Scorpion
+0 0 1000 1 1000 1

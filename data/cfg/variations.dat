@@ -1,0 +1,11 @@
+; ermaccer mugenhook - variations
+; Format:
+; a - Row
+; b - Column
+; c - Variations Number
+; d[c range] - Next Character IDs
+;
+;
+-1 -1 10 -1 57 58 59 60 61 62 63 64 65
+
+1 13 2 27 56

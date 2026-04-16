@@ -1,0 +1,69 @@
+; original sonya by MKP Team
+; MK3 arcade sprites ripped by Fly
+; MK3 sound rips by Le@N
+; explosion effects ripped by Tem(A)
+; compiled & updated by borg117
+
+;-------------------------------------------
+[Info]
+;-------------------------------------------
+
+name         = "sonya"
+displayname  = "Sonya"
+versiondate  = 18,06,2015
+mugenversion = 1.0
+pal.defaults = 1,2
+localcoord = 400,254
+;-------------------------------------------
+
+[Files]
+cmd      = 1.cmd
+cns      = 1.cns
+st       = 1.cns
+st2      = sp.st
+st3      = ../../data/MKP/bmoves.st
+st4      = ../../data/MKP/Pit.st
+st5      = ../../data/MKP/Fatality.st
+st6      = Finishers.st
+st7      = Kombos.st
+st8      = brutality.st
+stcommon = common1.cns
+sprite   = 1.sff
+anim     = sonya.air
+sound    = 1.snd
+pal1     = sonya_default.act
+pal2     = sonya_alter.act
+pal3     = sonya_gray.act
+pal4     = sonya_red.act
+pal5     = sonya_purple.act
+pal6     = sonya_black.act
+pal7     = sonya_khaki.act
+pal8     = sonya_blue.act
+pal9     = sonya_camo.act
+pal10    = sonya_yellow.act
+pal11    = sonya_brown.act
+pal12    = sonya_pink.act
+
+[Palette Keymap]
+a = 1
+b = 6
+c = 2
+x = 4
+y = 3
+z = 5
+a2 = 7
+b2 = 12
+c2 = 8
+x2 = 10
+y2 = 9
+z2 = 11
+
+
+;-------------------------------------------
+[Arcade]
+;-------------------------------------------
+
+intro.storyboard  = intro.def
+ending.storyboard = ../../data/ending/sonya_end.def
+
+;-------------------------------------------

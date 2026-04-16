@@ -1,0 +1,899 @@
+; Definition of fight screen
+
+; *** DO NOT MODIFY OR OVERWRITE THIS FILE ***
+; To customize, make a copy of this file in a subdirectory of your
+; motif's name. See readme.txt for details on motifs.
+
+; Notes about fonts:
+;   - do not index fonts greater than 9 (crash)
+;   - fonts indexed here do not refer to the ones in
+;     system.def
+;
+; See the section "How to Customize" at the end of
+; this file.
+
+;-----------------------------------------------------------
+;Directories are checked in this order:
+;1. current directory fight.def is in
+;2. data/
+;3. your MUGEN directory
+
+[Files]
+sff =FIGHT.sff
+snd =Fight.snd
+font1 =font/mk3.def;mk.fnt
+font2 =font/Name.fnt;def
+font3 =font/big.fnt
+font4 =font/Timer_MK3_Yellow.fnt
+font5 =font/mkbase.FNT
+font6 =font/umk3.def
+font7 =font/kombatzone.fnt
+font8 = font/kombat-zone_gris.fnt
+font9 = font/MK3small.def
+fightfx.sff =fightfx.sff
+fightfx.air =fightfx.air
+common.snd =common.snd
+
+;-----------------------------------------------------------
+[FightFx]
+scale = 1
+;-----------------------------------------------------------
+[Lifebar]
+
+;Player 1
+p1.pos    = 16,0
+p1.bg0.anim = 1
+p1.bg0.scale = 0.5,0.5
+p1.bg1.anim = 3
+p1.bg1.scale = 0.5,0.5
+p1.mid.spr = 3,1
+p1.mid.scale = 0.5,0.5
+p1.front.spr = 3,2
+p1.front.scale = 0.5,0.5
+p1.range.x  = -1,155
+p1.bg0.layerno = 2
+p1.bg1.layerno = 2
+p1.mid.layerno = 2
+p1.front.layerno = 2
+
+p1.bg2.anim = 300
+p1.bg2.layerno = 1
+p1.bg2.scale = 0.51,0.5
+
+;Player 2
+p2.pos    = 382,0
+p2.bg0.anim = 2
+p2.bg0.scale = 0.5,0.5
+p2.bg1.anim = 4
+p2.bg1.scale = 0.5,0.5
+p2.mid.spr = 3,1
+p2.mid.facing = -1
+p2.mid.scale = 0.5,0.5
+p2.front.spr = 3,2
+p2.front.facing = -1
+p2.front.scale = 0.5,0.5
+p2.range.x = 1,-155
+p2.bg0.layerno = 2
+p2.bg1.layerno = 2
+p2.mid.layerno = 2
+p2.front.layerno = 2
+
+p2.bg2.anim = 300
+p2.bg2.layerno = 1
+p2.bg2.scale = -0.51,0.5
+
+[Begin Action 1]
+1,1, 0,0, 1,,AS160D100
+;1,2, 0,0, 1
+
+[Begin Action 2]
+1,1, 0,0, 1, H,AS160D100
+;1,2, 0,0, 1, H
+
+[Begin Action 3]
+2,1, 0,0, -1
+
+[Begin Action 4]
+2,1, 0,0, -1, H
+
+[Simul Lifebar]
+
+;Player 1
+p1.pos    = 16,0
+p1.bg0.anim = 1
+p1.bg0.scale = 0.5,0.5
+p1.bg1.anim = 3
+p1.bg1.scale = 0.5,0.5
+p1.mid.spr = 3,1
+p1.mid.scale = 0.5,0.5
+p1.front.spr = 3,2
+p1.front.scale = 0.5,0.5
+p1.range.x  = -1,155
+p1.bg0.layerno = 2
+p1.bg1.layerno = 2
+p1.mid.layerno = 2
+p1.front.layerno = 2
+
+p1.bg2.anim = 300
+p1.bg2.layerno = 1
+p1.bg2.scale = 0.51,0.5
+
+;Player 2
+p2.pos    = 382,0
+p2.bg0.anim = 2
+p2.bg0.scale = 0.5,0.5
+p2.bg1.anim = 4
+p2.bg1.scale = 0.5,0.5
+p2.mid.spr = 3,1
+p2.mid.facing = -1
+p2.mid.scale = 0.5,0.5
+p2.front.spr = 3,2
+p2.front.facing = -1
+p2.front.scale = 0.5,0.5
+p2.range.x = 1,-155
+p2.bg0.layerno = 2
+p2.bg1.layerno = 2
+p2.mid.layerno = 2
+p2.front.layerno = 2
+
+p2.bg2.anim = 300
+p2.bg2.layerno = 1
+p2.bg2.scale = -0.51,0.5
+
+;Player 3
+p3.pos    = 16,-12
+p3.bg1.anim = 13
+p3.bg1.scale = 0.5,0.5
+p3.bg0.anim = 11
+p3.bg0.scale = 0.5,0.5
+p3.mid.spr = 3,1
+p3.mid.scale = 0.5,0.5
+p3.front.spr = 3,2
+p3.front.scale = 0.5,0.5
+p3.range.x  = -1,155
+p3.mid.layerno = 2
+p3.front.layerno = 2
+p3.bg1.layerno = 2
+p3.bg0.layerno = 1
+
+;Player 4
+p4.pos    = 382,-12
+p4.bg1.anim = 14
+p4.bg1.scale = 0.5,0.5
+p4.bg0.anim = 12
+p4.bg0.scale = 0.5,0.5
+p4.mid.spr = 3,1
+p4.mid.facing = -1
+p4.mid.scale = 0.5,0.5
+p4.front.spr = 3,2
+p4.front.facing = -1
+p4.front.scale = 0.5,0.5
+p4.range.x = 1,-155
+p4.mid.layerno = 2
+p4.front.layerno = 2
+p4.bg1.layerno = 2
+p4.bg0.layerno = 1
+
+[Begin Action 11]
+1,1, 0,0, 1, ,AS160D100
+
+[Begin Action 12]
+1,1, 0,0, 1, H,AS160D100
+;11,2, 0,0, 1, H
+
+[Begin Action 13]
+21,2, 0,0, -1
+
+[Begin Action 14]
+21,2, 0,0, -1, H
+
+[Turns Lifebar]
+
+;Player 1
+p1.pos    = 16,0
+p1.bg0.anim = 1
+p1.bg0.scale = 0.5,0.5
+p1.bg1.anim = 3
+p1.bg1.scale = 0.5,0.5
+p1.mid.spr = 3,1
+p1.mid.scale = 0.5,0.5
+p1.front.spr = 3,2
+p1.front.scale = 0.5,0.5
+p1.range.x  = -1,155
+p1.bg0.layerno = 2
+p1.bg1.layerno = 2
+p1.mid.layerno = 2
+p1.front.layerno = 2
+
+p1.bg2.anim = 300
+p1.bg2.layerno = 2
+p1.bg2.scale = 0.51,0.5
+
+;Player 2
+p2.pos    = 382,0
+p2.bg0.anim = 2
+p2.bg0.scale = 0.5,0.5
+p2.bg1.anim = 4
+p2.bg1.scale = 0.5,0.5
+p2.mid.spr = 3,1
+p2.mid.facing = -1
+p2.mid.scale = 0.5,0.5
+p2.front.spr = 3,2
+p2.front.facing = -1
+p2.front.scale = 0.5,0.5
+p2.range.x = 1,-155
+p2.bg0.layerno = 2
+p2.bg1.layerno = 2
+p2.mid.layerno = 2
+p2.front.layerno = 2
+
+p2.bg2.anim = 300
+p2.bg2.layerno = 2
+p2.bg2.scale = -0.51,0.5
+
+
+
+[Begin Action 5]
+1,3, 0,0, 1,,AS160D100
+;1,4, 0,0, 1
+
+[Begin Action 6]
+1,3, 0,0, 1 , H,AS160D100
+;1,4, 0,0, 1 , H
+
+[Begin Action 7]
+2,2, 0,0, -1
+
+[Begin Action 8]
+2,2, 0,0, -1, H
+
+; --level sounds---
+level1.snd = 21,1
+level2.snd = 21,1
+level3.snd = 21,1
+
+;-----------------------------------------------------------
+[Powerbar]
+
+;Player 1
+p1.pos    = 16,0
+p1.bg1.anim = 7
+p1.bg1.scale = 0.5,0.5
+p1.bg0.anim = 5
+p1.bg0.scale = 0.5,0.5
+p1.bg2.spr = 2,3
+p1.bg2.scale = 0.5,0.5
+p1.bg2.layerno = 2
+
+p1.front.spr = 120,0;3,3
+p1.front.offset = 0,237
+p1.range.x = 0,102;48
+p1.front.layerno = 2
+p1.mid.layerno = 2
+p1.bg1.layerno = 2
+p1.bg0.layerno = 1
+
+
+;Player 2
+p2.pos    = 382,0
+p2.bg1.anim = 8
+p2.bg1.scale = 0.5,0.5
+p2.bg0.anim = 6
+p2.bg0.scale = 0.5,0.5
+p2.bg2.spr = 2,3
+p2.bg2.scale = -0.5,0.5
+p2.bg2.layerno = 2
+p2.front.spr = 120,0;3,3
+p2.front.offset = -102,237
+;p2.front.facing = -1
+p2.range.x = -102,0;-48
+p2.bg2.layerno = 2
+p2.front.layerno = 2
+p2.mid.layerno = 2
+p2.bg1.layerno = 2
+p2.bg0.layerno = 1
+
+p2.bg3.spr = 2,5
+p2.bg3.layerno = 1
+p2.bg3.scale = 5.5,5.5
+p2.bg3.offset = 0,0
+;-----------------------------------------------------------
+[Face]
+;Player 1
+p1.pos    = 0,0
+p1.face.spr = 9000,3
+p1.face.scale = .5,.51
+p1.face.facing = 1
+p1.face.offset = 16,41
+p1.face.layerno = 2
+
+;Player 2
+p2.pos    = 0,0
+p2.face.spr = 9000,3
+p2.face.scale = .5,.51
+p2.face.facing = -1
+p2.face.offset = 382,41
+p2.face.layerno = 2
+
+[Simul Face]
+;Player 1
+p1.pos    = -9999,-9999
+p1.bg.spr = 60,0
+p1.face.spr = 9000,999
+p1.face.scale = 0.8,0.8
+p1.face.facing = 1
+p1.face.offset = 990,910
+;Player 2
+p2.pos    = -9999,-9999
+p2.bg.spr = 60,0
+p2.bg.facing = -1
+p2.face.spr = 9000,999
+p2.face.scale = 0.8,0.8
+p2.face.facing = -1
+p2.face.offset = 990,910
+;Player 3
+p3.pos    = -9999,-9999
+p3.face.spr = 9000,999
+p3.face.scale = 0.8,0.8
+p3.face.facing = 1
+p3.face.offset = 911,910
+;Player 4
+p4.pos    = -9999,-9999
+p4.bg.facing = -1
+p4.face.spr = 9000,999
+p4.face.scale = 0.8,0.8
+p4.face.facing = -1
+p4.face.offset = -911,910
+
+[Turns Face]
+;Player 1
+p1.pos    = 0,0
+p1.face.spr = 9000,3
+p1.face.scale = .5,.51
+p1.face.facing = 1
+p1.face.offset = 16,41
+p1.face.layerno = 2
+p1.teammate.pos = 991,951
+p1.teammate.spacing = 14,0
+p1.teammate.bg.spr = 70,0
+p1.teammate.ko.spr = 71,0
+p1.teammate.face.spr = 9000,3
+p1.teammate.face.scale = 0.5,0.53
+p1.teammate.face.facing = 1
+p1.teammate.face.offset = 990,990
+;Player 2
+p2.pos    = 0,0
+p2.face.spr = 9000,3
+p2.face.scale = .5,.51
+p2.face.facing = -1
+p2.face.offset = 382,41
+p2.face.layerno = 2
+p2.teammate.pos = 999,999
+p2.teammate.spacing = -14,0
+p2.teammate.bg.spr = 70,0
+p2.teammate.bg.facing = -1
+p2.teammate.ko.spr = 71,0
+p2.teammate.ko.facing = -1
+p2.teammate.face.spr = 9000,3
+p2.teammate.face.scale = 0.54,0.53
+p2.teammate.face.facing = -1
+p2.teammate.face.offset = 999,990
+
+;-----------------------------------------------------------
+[Name]
+p1.pos = 16,34
+p1.name.font = 2,0,1
+p2.pos = 382,34
+p2.name.font = 2,0,-1
+p1.name.layerno = 2
+p2.name.layerno = 2
+
+[Simul Name]
+p1.pos = 16,34
+p1.name.font = 2,0,1
+p2.pos = 382,34
+p2.name.font = 2,0,-1
+p3.pos = 16,22
+p3.name.font = 2,0,1
+p4.pos = 382,22
+p4.name.font = 2,0,-1
+p1.name.layerno = 2
+p2.name.layerno = 2
+p3.name.layerno = 2
+p4.name.layerno = 2
+
+[Turns Name]
+p1.pos = 16,34
+p1.name.font = 2,0,1
+p2.pos = 382,34
+p2.name.font = 2,0,-1
+p1.name.layerno = 2
+p2.name.layerno = 2
+;-----------------------------------------------------------
+[Time]
+pos = 199,33
+;bg.spr = 
+counter.layerno = 2
+counter.offset = 0,0
+counter.font = 4,0
+framespercount = 60
+
+;-----------------------------------------------------------
+[Combo]
+
+
+
+;-----------------------------------------------------------
+[Round]
+match.wins = 2
+start.waittime = 0;30
+
+round.time = 0
+round.default.offset = 200, -900;85
+;round.default.font = 6,0
+;round.default.text = Round %i
+round.default.displaytime = 0;60
+;round1.snd = 1000,0
+;round2.snd = 1000,1
+;round3.snd = 1000,2
+;round4.snd = 1000,3
+;;round.sndtime = 0
+
+fight.time = 0;15
+fight.offset = 200, -900;75
+;fight.anim = 80
+;fight.snd = 1000,5
+fight.sndtime = 0;30
+ctrl.time = 0;50
+
+; KO
+KO.time    = 0              ;Time to show KO component
+;KO.offset  = 160, 0        ;Component for KO display
+;KO.anim    = 200            ;.
+KO.snd     = 1000,4            ;Sound to play for KO announcement
+; Double KO
+DKO.offset = 160, -50
+DKO.font   = 6,0
+DKO.text   = Double K.O.
+DKO.displaytime = 60
+DKO.snd    = 1000,4
+
+TO.offset  = 200, 94
+;TO.anim    = 40
+TO.font = 6,0
+TO.text = TIME UP!	
+TO.displaytime = -1
+TO.snd     = 2,2
+KO.sndtime = 1      ;(Applies to DKO and TO as well)
+
+slow.time  = 0
+over.waittime = 0;0         ;Time to wait after KO before player control is stopped
+over.hittime = 0          ;Time after KO that players can still damage each other (for double KO)
+over.wintime = 0;0          ;Time to wait before players change to win states
+over.time = 20;70            ;Time to wait before round ends
+over.fadeout.time = 1
+; Time to wait before showing win/draw message
+win.time = 0;20
+; Win text
+win.offset = 200, 75
+win.font = 6,0
+;win.text = %s Wins
+win.displaytime = 1;-1
+; 2-player win text
+win2.offset = 200, 80
+win2.font = 6,0
+;win2.text = %s/%s win
+win2.displaytime = -1
+; Draw text
+draw.offset = 200, 70
+draw.font = 6,0
+draw.text = 
+draw.displaytime = -1
+
+;"Round" Animation
+[Begin Action 20]
+20,0, 160,0, 2
+
+;"Fight!" Animation
+[Begin Action 80]
+80, 0, 0, 0, 1
+80, 1, 0, 0, 1
+80, 2, 0, 0, 1
+80, 3, 0, 0, 1
+80, 4, 0, 0, 1
+80, 5, 0, 0, 1
+80, 6, 0, 0, 1
+80, 7, 0, 0, 1
+80, 8, 0, 0, 1
+80, 9, 0, 0, 1
+80, 10, 0, 0, 1
+80, 11, 0, 0, 1
+80, 12, 0, 0, 1
+80, 13, 0, 0, 1
+80, 14, 0, 0, 1
+80, 15, 0, 0, 2
+80, 16, 0, 0, 2
+80, 15, 0, 0, 2
+80, 16, 0, 0, 2
+80, 15, 0, 0, 2
+80, 16, 0, 0, 2
+80, 15, 0, 0, 2
+80, 16, 0, 0, 10
+80, 17, 0, 0, 3
+80, 18, 0, 0, 3
+80, 19, 0, 0, 3
+80, 20, 0, 0, 3
+80, 21, 0, 0, 3
+80, 22, 0, 0, 3
+80, 23, 0, 0, 3
+80, 24, 0, 0, 3
+80, 25, 0, 0, 3
+80, 26, 0, 0, 3
+80, 27, 0, 0, 3
+80, 28, 0, 0, 3
+80, 29, 0, 0, 3
+80, 30, 0, 0, 3
+80, 31, 0, 0, 3
+80, 32, 0, 0, 3
+80, 33, 0, 0, 3
+
+
+;"K.O." Animation
+[Begin Action 210]
+200,0, 0,0, 1
+200,1, 0,0, 2
+200,0, 0,0, 2
+200,1, 0,0, 1
+200,0, 0,0, 1
+200,1, 0,0, 11
+200,2, 0,0, 2
+200,3, 0,0, 2
+200,2, 0,0, 2
+200,3, 0,0, 1
+200,2, 0,0, 1
+200,3, 0,0, 9
+200,4, 0,0, 2
+200,3, 0,0, 2
+200,4, 0,0, 2
+200,3, 0,0, 65
+
+;"T.O." Animation
+[Begin Action 220]
+220,0, 0,0, -1
+
+;-----------------------------------------------------------
+[WinIcon]
+p1.pos = 7,35   ;33,53
+p2.pos = 393,35   ;286,53
+; Offset for next icon (x,y)
+p1.iconoffset = 0,12  
+p2.iconoffset = 0,12
+; Counter text font and offset for representing wins
+p1.counter.offset = 0,4
+p1.counter.font = 6,0,1
+p1.counter.layerno = 2
+p1.counter.scale = .5,.5
+p2.counter.offset = 0,4
+p2.counter.font = 6,0,-1
+p2.counter.layerno = 2
+p2.counter.scale = .5,.5
+; Win by normal
+p1.n.anim = 111
+p1.n.layerno = 2
+p1.n.scale = .3,.3
+p2.n.anim = 111
+p2.n.layerno = 2
+p2.n.scale = .3,.3
+; Win by special
+p1.s.anim = 111
+p1.s.layerno = 2
+p1.s.scale = .3,.3
+p2.s.anim = 111
+p2.s.layerno = 2
+p2.s.scale = .3,.3
+; Win by hyper (super)
+p1.h.anim = 111
+p1.h.layerno = 2
+p1.h.scale = .3,.3
+p2.h.anim = 111
+p2.h.layerno = 2
+p2.h.scale = .3,.3
+; Win by normal throw
+p1.throw.anim = 111
+p1.throw.layerno = 2
+p1.throw.scale = .3,.3
+p2.throw.anim = 111
+p2.throw.layerno = 2
+p2.throw.scale = .3,.3
+; Win by cheese
+p1.c.anim = 111
+p1.c.layerno = 2
+p1.c.scale = .3,.3
+p2.c.anim = 111
+p2.c.layerno = 2
+p2.c.scale = .3,.3
+; Win by time over
+p1.t.anim = 111
+p1.t.layerno = 2
+p1.t.scale = .3,.3
+p2.t.anim = 111
+p2.t.layerno = 2
+p2.t.scale = .3,.3
+; Win by suicide (here's a fun one)
+p1.suicide.anim = 111
+p1.suicide.layerno = 2
+p1.suicide.scale = .3,.3
+p2.suicide.anim = 111
+p2.suicide.layerno = 2
+p2.suicide.scale = .3,.3
+; Opponent beaten by his own teammate (another fun one)
+p1.teammate.anim = 111
+p1.teammate.layerno = 2
+p1.teammate.scale = .3,.3
+p2.teammate.anim = 111
+p2.teammate.layerno = 2
+p2.teammate.scale = .3,.3
+; Win by perfect (overlay icon)
+;p1.perfect.anim = 111
+;p1.perfect.layerno = 2
+;p2.perfect.anim = 111
+;p2.perfect.layerno = 2
+; Use icons up until this number of wins
+useiconupto = 2
+
+[Begin Action 111]
+100,0, 0,0, 9
+100,1, 0,0, 6
+100,2, 0,0, 6
+100,3, 0,0, 6
+100,4, 0,0, 6
+100,5, 0,0, 6
+100,6, 0,0, 6
+100,7, 0,0, 6
+100,8, 0,0, 6
+
+
+[Begin Action 300]
+300,0, 0,0, 2
+300,1, 0,0, 2
+300,2, 0,0, 2
+300,3, 0,0, 2
+300,4, 0,0, 2
+300,5, 0,0, 2
+300,6, 0,0, 2
+300,7, 0,0, 2
+300,8, 0,0, 2
+300,9, 0,0, 2
+300,10, 0,0, 2
+300,11, 0,0, 2
+300,12, 0,0, 2
+300,13, 0,0, 2
+300,14, 0,0, 2
+300,15, 0,0, 2
+300,16, 0,0, 2
+300,17, 0,0, 2
+300,18, 0,0, 2
+300,19, 0,0, 2
+300,20, 0,0, 2
+300,21, 0,0, 2
+300,22, 0,0, 2
+300,23, 0,0, 2
+300,24, 0,0, 2
+300,25, 0,0, 2
+300,26, 0,0, 2
+300,27, 0,0, 2
+300,28, 0,0, 2
+300,29, 0,0, 2
+300,30, 0,0, 2
+300,31, 0,0, 2
+300,32, 0,0, 2
+300,33, 0,0, 2
+300,34, 0,0, 2
+300,35, 0,0, 2
+300,36, 0,0, 2
+300,37, 0,0, 2
+300,38, 0,0, 2
+300,39, 0,0, 2
+300,40, 0,0, 2
+300,41, 0,0, 2
+300,42, 0,0, 2
+300,43, 0,0, 2
+300,44, 0,0, 2
+300,45, 0,0, 2
+300,46, 0,0, 2
+300,47, 0,0, 2
+300,48, 0,0, 2
+300,49, 0,0, 2
+300,50, 0,0, 2
+300,51, 0,0, 2
+300,52, 0,0, 2
+300,53, 0,0, 2
+300,54, 0,0, 2
+300,55, 0,0, 2
+300,56, 0,0, 2
+300,57, 0,0, 2
+300,58, 0,0, 2
+300,59, 0,0, 2
+300,60, 0,0, 2
+300,61, 0,0, 2
+300,62, 0,0, 2
+300,63, 0,0, 2
+300,64, 0,0, 2
+300,65, 0,0, 2
+300,66, 0,0, 2
+300,67, 0,0, 2
+300,68, 0,0, 2
+300,69, 0,0, 2
+300,70, 0,0, 2
+300,71, 0,0, 2
+300,72, 0,0, 2
+300,73, 0,0, 2
+300,74, 0,0, 2
+300,75, 0,0, 2
+300,76, 0,0, 2
+300,77, 0,0, 2
+300,78, 0,0, 2
+300,79, 0,0, 2
+300,80, 0,0, 2
+300,81, 0,0, 2
+300,82, 0,0, 2
+300,83, 0,0, 2
+300,84, 0,0, 2
+300,85, 0,0, 2
+300,86, 0,0, 2
+300,87, 0,0, 2
+300,88, 0,0, 2
+300,89, 0,0, 2
+300,90, 0,0, 2
+300,91, 0,0, 2
+300,92, 0,0, 2
+300,93, 0,0, 2
+300,94, 0,0, 2
+300,95, 0,0, 2
+300,96, 0,0, 2
+300,97, 0,0, 2
+300,98, 0,0, 2
+300,99, 0,0, 2
+300,100, 0,0, 2
+300,101, 0,0, 2
+300,102, 0,0, 2
+300,103, 0,0, 2
+300,104, 0,0, 2
+300,105, 0,0, 2
+300,106, 0,0, 2
+300,107, 0,0, 2
+300,108, 0,0, 2
+300,109, 0,0, 2
+300,110, 0,0, 2
+300,111, 0,0, 2
+300,112, 0,0, 2
+300,113, 0,0, 2
+300,114, 0,0, 2
+300,115, 0,0, 2
+300,116, 0,0, 2
+300,117, 0,0, 2
+300,118, 0,0, 2
+300,119, 0,0, 2
+300,120, 0,0, 2
+300,121, 0,0, 2
+300,122, 0,0, 2
+300,123, 0,0, 2
+300,124, 0,0, 2
+300,125, 0,0, 2
+300,126, 0,0, 2
+300,127, 0,0, 2
+300,128, 0,0, 2
+300,129, 0,0, 2
+300,130, 0,0, 2
+300,131, 0,0, 2
+300,132, 0,0, 2
+300,133, 0,0, 2
+300,134, 0,0, 2
+300,135, 0,0, 2
+300,136, 0,0, 2
+300,137, 0,0, 2
+300,138, 0,0, 2
+300,139, 0,0, 2
+300,140, 0,0, 2
+300,141, 0,0, 2
+300,142, 0,0, 2
+300,143, 0,0, 2
+300,144, 0,0, 2
+300,145, 0,0, 2
+300,146, 0,0, 2
+300,147, 0,0, 2
+300,148, 0,0, 2
+300,149, 0,0, 2
+300,150, 0,0, 2
+300,151, 0,0, 2
+300,152, 0,0, 2
+300,153, 0,0, 2
+300,154, 0,0, 2
+300,155, 0,0, 2
+300,156, 0,0, 2
+300,157, 0,0, 2
+300,158, 0,0, 2
+300,159, 0,0, 2
+300,160, 0,0, 2
+300,161, 0,0, 2
+300,162, 0,0, 2
+300,163, 0,0, 2
+300,164, 0,0, 2
+300,165, 0,0, 2
+300,166, 0,0, 2
+300,167, 0,0, 2
+300,168, 0,0, 2
+300,169, 0,0, 2
+300,170, 0,0, 2
+300,171, 0,0, 2
+300,172, 0,0, 2
+300,173, 0,0, 2
+300,174, 0,0, 2
+300,175, 0,0, 2
+300,176, 0,0, 2
+300,177, 0,0, 2
+300,178, 0,0, 2
+300,179, 0,0, 2
+300,180, 0,0, 2
+300,181, 0,0, 2
+300,182, 0,0, 2
+300,183, 0,0, 2
+300,184, 0,0, 2
+300,185, 0,0, 2
+300,186, 0,0, 2
+300,187, 0,0, 2
+300,188, 0,0, 2
+300,189, 0,0, 2
+300,190, 0,0, 2
+300,191, 0,0, 2
+300,192, 0,0, 2
+300,193, 0,0, 2
+300,194, 0,0, 2
+300,195, 0,0, 2
+300,196, 0,0, 2
+300,197, 0,0, 2
+300,198, 0,0, 2
+300,199, 0,0, 2
+300,200, 0,0, 2
+300,201, 0,0, 2
+300,202, 0,0, 2
+300,203, 0,0, 2
+300,204, 0,0, 2
+300,205, 0,0, 2
+300,206, 0,0, 2
+300,207, 0,0, 2
+300,208, 0,0, 2
+300,209, 0,0, 2
+300,210, 0,0, 2
+300,211, 0,0, 2
+300,212, 0,0, 2
+300,213, 0,0, 2
+300,214, 0,0, 2
+300,215, 0,0, 2
+300,216, 0,0, 2
+300,217, 0,0, 2
+300,218, 0,0, 2
+300,219, 0,0, 2
+300,220, 0,0, 2
+300,221, 0,0, 2
+300,222, 0,0, 2
+300,223, 0,0, 2
+300,224, 0,0, 2
+300,225, 0,0, 2
+300,226, 0,0, 2
+300,227, 0,0, 2
+300,228, 0,0, 2
+300,229, 0,0, 2
+300,230, 0,0, 2
+300,231, 0,0, 2
+300,232, 0,0, 2
+300,233, 0,0, 2
+300,234, 0,0, 2
+300,235, 0,0, 2
+300,236, 0,0, 2
+300,237, 0,0, 2
+300,238, 0,0, 2
+300,239, 0,0, 2
+300,240, 0,0, 2
+300,241, 0,0, 2
+300,242, 0,0, 2
